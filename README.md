@@ -5,11 +5,10 @@ Cloudflare Pages project `inf-sudoku` on branch `main`.
 
 ## Website design
 
-`style/refresh.css` is the shared Focus design layer, loaded after the original
-base/game styles. It defines light and dark tokens, responsive layouts, readable
-action colors, keyboard focus, the home preview, article styles, and game controls.
-Keep the existing cyan/ink app identity and real icon assets. The website remains
-a static site; no runtime framework or external font download is required.
+`style/refresh.css` defines the shared light and dark palette, floating navigation,
+article styling, and game controls. `style/home.css` styles the homepage puzzle,
+theme preview, and device gallery. The website is static and uses system fonts
+and native browser controls.
 
 The editable [design reference](docs/design/README.md) and token inventory live
 in this repository. Production HTML and CSS are the implemented design.
@@ -46,12 +45,10 @@ To refresh product pages and visual/navigation content without regenerating play
 node scripts/refresh-site.mjs
 ```
 
-The refresh is idempotent. It updates localized home headlines, existing guide
-links, skip links, active navigation, 11-language selectors, RTL direction, and
-the shared stylesheet reference. It preserves canonical URLs, alternate links,
-policy text. Product pages derive descriptions, structured data, and FAQ from
-the shared product source. The sitemap keeps all 88 existing URLs and marks
-only the 66 changed product/game pages with the snapshot's `lastmod` date.
+The refresh is idempotent. It generates the 11 localized homepages from
+`scripts/home-i18n.json` and the product fact source. It applies shared navigation
+to all 88 routes. Canonical URLs, language alternates, and the URL inventory in
+the sitemap are stable. Product metadata and FAQ copy follow the product snapshot.
 
 ## Validate and release
 

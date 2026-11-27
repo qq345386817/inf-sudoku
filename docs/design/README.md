@@ -1,18 +1,11 @@
-# Website design reference
+# Infinity Sudoku website design
 
-Use the existing Infinity Sudoku identity: quiet 9×9 logic, cyan ink, and clear decisions. Keep copy concrete: “Play”, difficulty, notes, hints, and the App Store. Do not invent ratings, user counts, medical claims, or account synchronization.
+The homepage opens with one playable 9×9 puzzle alongside the product introduction. On desktop, the board stays in view while the three steps scroll past it. On smaller screens the introduction, board, and steps follow in document order. Selecting or entering a number hands control to the player and starts from the original clues. The full browser game opens at `/play`.
 
-Use `text` and `muted` on `bg` or `surface`. Use `action` for the main play action and `on-action` for its text. Keep the original `primary`, `primary-dark`, `cream`, and `gold` for identity and decoration. Do not put small white text on `primary`; the semantic `action` token provides accessible contrast. Decorative `border` is not a focus indicator: use `focus` for keyboard interaction. Use `error` on `error-bg` with a visible underline.
+Mist-colored bands mark the theme preview and the Apple device gallery. Between them, the daily challenge, candidate helper, and print preview alternate sides. The daily illustration highlights the current local day. The page ends with the web and app comparison, five questions from the product facts, the existing guides, and two ways to start playing.
 
-Use the `sans` family and the six Interface text styles. Avenir Next is a system font; use the documented fallback stack when it is unavailable. No font download is required. Keep headings balanced, controls at least 44px high, and mobile descriptions and primary actions before previews. Use `space-1` through `space-6` for rhythm; use `radius-sm` on controls and `radius-lg` only on the large board and preview. Keep page backgrounds solid. Limit `shadow` to those two large surfaces.
+Use the system appearance and the sans stack in [refresh.css](../../style/refresh.css). Use `action` and `on-action` together for filled controls, `muted` for supporting copy, and `focus` for keyboard outlines. The primary brand cyan, dark cyan, paper tint, and gold provide decorative accents. For wrong inputs use a separate text message and the board error surface. Under reduced motion, the guided board stays static until the player acts, and section transitions are disabled. The Arabic layout mirrors the navigation and content columns while the number grids read left to right.
 
-Keep the browser game distinct from the native app: the web puzzle is free, requires no account, and keeps its board only in the current page. Daily challenges, history, themes, and printing belong to the Apple app. Preserve the App Store link next to browser play.
+The four illustrated previews use the App themes Ink River, Garden Window, Bioluminescent Abyss, and Blue-Green Landscape. The theme names and Pro labels match the App theme manifest. The first two previews use the plain board in light and dark. The theme art is requested when its tab is selected. The gallery uses existing iPhone, Mac, and Apple TV product captures, plus an iPad simulator capture of the running App. WebP copies live in `images/themes/` and `images/showcase/`.
 
-Use the real source icon from the website's `favicon/apple-touch-icon.png` and the real store glyph in `images/app-store-icon.svg` in production. Use inline stroke SVG for utility icons. Do not reconstruct the brush icon, add emoji, or import another brand's identity. The design canvas uses the plain wordmark because the asset import tool is unavailable.
-
-Production CSS is the source of truth in [`style/refresh.css`](../../style/refresh.css). This system is its design export. It contains 23 colors in two themes, six type styles, six spacing levels, three radii, and one shadow. Read `tokens.json` for exact values. The design system declares no component bundle; use semantic HTML with those values. The existing website has no exported JavaScript component library.
-
-Not synced: source PNG/SVG identity assets remain in the production website; the current environment has no design-system asset importer. No font binary is missing: the family uses system fonts.
-
-
-The obsolete canvas prototypes and plugin state are not part of this source. The live HTML and CSS implement the design. Update this token reference when changing the production palette or typography. Printing in the Apple app is available on iPhone, iPad, and Mac.
+Edit [product-content.json](../../scripts/product-content.json) for localized product facts and [home-i18n.json](../../scripts/home-i18n.json) for homepage labels and instructions. Run `node scripts/refresh-site.mjs` from the website root to refresh the 88 pages. The landing styles are in [home.css](../../style/home.css). Keep [tokens.json](tokens.json) in sync with the shared styles.
