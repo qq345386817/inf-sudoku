@@ -1,0 +1,541 @@
+{
+  "en": {
+    "kicker": "Endless 9×9 Sudoku",
+    "tagline": "Solve a fresh puzzle, take on the daily challenge, or settle in with a favorite theme.",
+    "play": "Play online",
+    "walkthrough": "Try the first three moves",
+    "board": "Try a 9×9 puzzle",
+    "select": "Select an empty square and enter a number.",
+    "wrong": "That number doesn’t fit here.",
+    "correct": "Correct. Keep going!",
+    "complete": "Puzzle complete. Ready for another?",
+    "reset": "Reset",
+    "candidates": "Candidates",
+    "gridCell": "Row {row}, column {col}",
+    "themes": "Choose your setting",
+    "themeNote": "The plain board is free. Some artwork is available with Pro or requires a download.",
+    "dailySample": "Today’s challenge",
+    "week": "This week",
+    "candidatesSample": "Preview candidate help",
+    "printSample": "Print preview",
+    "comparison": "Play in your browser or on Apple devices",
+    "browser": "Free browser game",
+    "app": "Apple app",
+    "endTitle": "Make time for one more puzzle.",
+    "endNote": "Free to play. No account needed for the browser game.",
+    "menu": "Menu",
+    "steps": [
+      [
+        "Look at the related squares",
+        "The highlighted row, column and 3×3 box show where to look."
+      ],
+      [
+        "Show possible numbers",
+        "Turn on candidates to see which numbers can still fit."
+      ],
+      [
+        "Place a number",
+        "Enter a digit and get immediate feedback. Finish the puzzle or start a fresh one."
+      ]
+    ],
+    "themeNames": [
+      "Light",
+      "Dark",
+      "Ink River",
+      "Garden Window",
+      "Bioluminescent Abyss",
+      "Blue-Green Landscape"
+    ],
+    "browserBody": "Play generated puzzles with notes, undo, erase, and a hint that reveals a correct digit. The board is kept only on the current page."
+  },
+  "zh-Hans": {
+    "kicker": "无限 9×9 数独",
+    "tagline": "随时开一局，解今日挑战，或换上喜欢的主题慢慢玩。",
+    "play": "立即在线玩",
+    "walkthrough": "试试前三步",
+    "board": "试玩 9×9 数独",
+    "select": "选一个空格，再填入数字。",
+    "wrong": "这个数字不适合填在这里。",
+    "correct": "填对了，继续！",
+    "complete": "这局解开了。再来一局？",
+    "reset": "重置",
+    "candidates": "候选数",
+    "gridCell": "第 {row} 行，第 {col} 列",
+    "themes": "选择适合自己的画面",
+    "themeNote": "简洁棋盘免费。部分主题需要 Pro 或联网下载。",
+    "dailySample": "今日挑战",
+    "week": "本周",
+    "candidatesSample": "预览候选数",
+    "printSample": "打印预览",
+    "comparison": "在网页或 Apple 设备上玩",
+    "browser": "免费网页版",
+    "app": "Apple App",
+    "endTitle": "留一点时间，再解一局。",
+    "endNote": "网页版免费玩，无需注册。",
+    "menu": "菜单",
+    "steps": [
+      [
+        "看清关联格",
+        "高亮的同行、同列和同宫告诉你从哪里入手。"
+      ],
+      [
+        "查看可填数字",
+        "开启候选数，看看这个格子还能填哪些数字。"
+      ],
+      [
+        "填入数字",
+        "填数后立即获得反馈。解完这局，或者开一局新的。"
+      ]
+    ],
+    "themeNames": [
+      "简洁浅色",
+      "简洁深色",
+      "水墨江山",
+      "园窗仕女",
+      "生物光深渊",
+      "青绿山水"
+    ],
+    "browserBody": "随机开局，支持笔记、撤销、擦除和揭示正确数字的提示。棋盘仅保留在当前页面。"
+  },
+  "zh-Hant": {
+    "kicker": "無限 9×9 數獨",
+    "tagline": "隨時開一局、解今日挑戰，或換上喜歡的主題慢慢玩。",
+    "play": "立即線上玩",
+    "walkthrough": "試試前三步",
+    "board": "試玩 9×9 數獨",
+    "select": "選一個空格，再填入數字。",
+    "wrong": "這個數字不適合填在這裡。",
+    "correct": "填對了，繼續！",
+    "complete": "這局解開了。再來一局？",
+    "reset": "重設",
+    "candidates": "候選數",
+    "gridCell": "第 {row} 列，第 {col} 欄",
+    "themes": "選擇適合自己的畫面",
+    "themeNote": "簡潔棋盤免費。部分主題需要 Pro 或連網下載。",
+    "dailySample": "今日挑戰",
+    "week": "本週",
+    "candidatesSample": "預覽候選數",
+    "printSample": "列印預覽",
+    "comparison": "在網頁或 Apple 裝置上玩",
+    "browser": "免費網頁版",
+    "app": "Apple App",
+    "endTitle": "留一點時間，再解一局。",
+    "endNote": "網頁版免費玩，無須註冊。",
+    "menu": "選單",
+    "steps": [
+      [
+        "看清相關格",
+        "醒目標示的同列、同欄和同宮告訴你從哪裡著手。"
+      ],
+      [
+        "查看可填數字",
+        "開啟候選數，看看這一格還能填哪些數字。"
+      ],
+      [
+        "填入數字",
+        "填數後立即獲得回饋。解完這局，或開一局新的。"
+      ]
+    ],
+    "themeNames": [
+      "簡潔淺色",
+      "簡潔深色",
+      "水墨江山",
+      "園窗仕女",
+      "生物光深淵",
+      "青綠山水"
+    ],
+    "browserBody": "隨機開局，支援筆記、復原、擦除和揭示正確數字的提示。棋盤僅保留於目前頁面。"
+  },
+  "ja": {
+    "kicker": "無限に遊べる 9×9 数独",
+    "tagline": "新しい問題や今日のチャレンジに、お気に入りのテーマでじっくり取り組めます。",
+    "play": "オンラインで遊ぶ",
+    "walkthrough": "最初の3手を試す",
+    "board": "9×9 数独を試す",
+    "select": "空いているマスを選び、数字を入れます。",
+    "wrong": "このマスにその数字は入りません。",
+    "correct": "正解です。続けましょう！",
+    "complete": "クリアしました。もう1問解きますか？",
+    "reset": "リセット",
+    "candidates": "候補",
+    "gridCell": "{row} 行 {col} 列",
+    "themes": "好みのテーマを選ぶ",
+    "themeNote": "シンプルな盤面は無料です。一部のテーマには Pro やダウンロードが必要です。",
+    "dailySample": "今日のチャレンジ",
+    "week": "今週",
+    "candidatesSample": "候補のプレビュー",
+    "printSample": "印刷プレビュー",
+    "comparison": "ブラウザでも Apple デバイスでも",
+    "browser": "無料のブラウザ版",
+    "app": "Apple アプリ",
+    "endTitle": "あと1問、解いてみませんか。",
+    "endNote": "ブラウザ版は無料で、登録も不要です。",
+    "menu": "メニュー",
+    "steps": [
+      [
+        "関連するマスを見る",
+        "同じ行・列・3×3 ブロックが強調されます。"
+      ],
+      [
+        "入る数字を確認する",
+        "候補をオンにすると、そのマスに入る可能性のある数字が表示されます。"
+      ],
+      [
+        "数字を入れる",
+        "入力するとすぐに結果がわかります。この問題を解くか、新しい問題を始められます。"
+      ]
+    ],
+    "themeNames": [
+      "ライト",
+      "ダーク",
+      "水墨の川山",
+      "庭窓の佳人",
+      "発光する深海",
+      "青緑山水"
+    ],
+    "browserBody": "自動生成される問題で、メモ、元に戻す、消去、正解を1マス表示するヒントが使えます。盤面は現在のページ内でのみ保持されます。"
+  },
+  "ko": {
+    "kicker": "끝없이 즐기는 9×9 스도쿠",
+    "tagline": "새 퍼즐이나 오늘의 도전에 원하는 테마를 골라 천천히 몰입해 보세요.",
+    "play": "온라인으로 플레이",
+    "walkthrough": "처음 세 단계 따라 하기",
+    "board": "9×9 퍼즐 체험",
+    "select": "빈 칸을 선택하고 숫자를 입력하세요.",
+    "wrong": "이 칸에 들어갈 숫자가 아니에요.",
+    "correct": "맞았습니다. 계속해 보세요!",
+    "complete": "퍼즐을 풀었습니다. 한 판 더 할까요?",
+    "reset": "초기화",
+    "candidates": "후보 숫자",
+    "gridCell": "{row}행 {col}열",
+    "themes": "나에게 맞는 테마 선택",
+    "themeNote": "기본 보드는 무료입니다. 일부 테마에는 Pro 또는 다운로드가 필요합니다.",
+    "dailySample": "오늘의 도전",
+    "week": "이번 주",
+    "candidatesSample": "후보 숫자 미리 보기",
+    "printSample": "인쇄 미리 보기",
+    "comparison": "브라우저와 Apple 기기에서 플레이",
+    "browser": "무료 브라우저 게임",
+    "app": "Apple 앱",
+    "endTitle": "한 판 더 풀어 볼 시간.",
+    "endNote": "브라우저 게임은 무료이며 계정이 필요 없습니다.",
+    "menu": "메뉴",
+    "steps": [
+      [
+        "연결된 칸 확인하기",
+        "같은 행, 열, 3×3 영역을 강조해 어디를 볼지 알려 줍니다."
+      ],
+      [
+        "가능한 숫자 살펴보기",
+        "후보 숫자를 켜면 그 칸에 들어갈 수 있는 숫자가 표시됩니다."
+      ],
+      [
+        "숫자 넣기",
+        "숫자를 넣으면 바로 결과를 확인합니다. 계속 풀거나 새로운 퍼즐을 시작하세요."
+      ]
+    ],
+    "themeNames": [
+      "라이트",
+      "다크",
+      "수묵 강산",
+      "정원 창가의 여인",
+      "생물발광 심연",
+      "청록 산수"
+    ],
+    "browserBody": "새로 만든 퍼즐에서 메모, 실행 취소, 지우기, 정답 숫자 하나를 보여 주는 힌트를 사용할 수 있습니다. 보드는 현재 페이지에만 유지됩니다."
+  },
+  "de": {
+    "kicker": "Unendlich viele 9×9-Sudokus",
+    "tagline": "Löse ein neues Rätsel oder die Tagesaufgabe in deinem Lieblingsthema.",
+    "play": "Online spielen",
+    "walkthrough": "Die ersten drei Schritte",
+    "board": "Ein 9×9-Sudoku ausprobieren",
+    "select": "Wähle ein leeres Feld und gib eine Zahl ein.",
+    "wrong": "Diese Zahl passt hier nicht.",
+    "correct": "Richtig. Weiter so!",
+    "complete": "Rätsel gelöst. Lust auf ein weiteres?",
+    "reset": "Zurücksetzen",
+    "candidates": "Kandidaten",
+    "gridCell": "Zeile {row}, Spalte {col}",
+    "themes": "Wähle dein Thema",
+    "themeNote": "Das schlichte Brett ist kostenlos. Einige Motive erfordern Pro oder einen Download.",
+    "dailySample": "Heutige Aufgabe",
+    "week": "Diese Woche",
+    "candidatesSample": "Kandidatenvorschau",
+    "printSample": "Druckvorschau",
+    "comparison": "Im Browser oder auf Apple-Geräten spielen",
+    "browser": "Kostenlos im Browser",
+    "app": "Apple-App",
+    "endTitle": "Zeit für noch ein Rätsel.",
+    "endNote": "Im Browser kostenlos und ohne Konto spielen.",
+    "menu": "Menü",
+    "steps": [
+      [
+        "Zusammengehörige Felder sehen",
+        "Die markierte Zeile, Spalte und der 3×3-Block zeigen, wo du nachsehen kannst."
+      ],
+      [
+        "Mögliche Zahlen anzeigen",
+        "Aktiviere die Kandidaten, um die möglichen Zahlen für das Feld zu sehen."
+      ],
+      [
+        "Eine Zahl einsetzen",
+        "Du erhältst sofort Feedback. Löse das Rätsel oder starte ein neues."
+      ]
+    ],
+    "themeNames": [
+      "Hell",
+      "Dunkel",
+      "Tuschfluss",
+      "Dame am Gartenfenster",
+      "Biolumineszente Tiefe",
+      "Blaugrüne Landschaft"
+    ],
+    "browserBody": "Spiele generierte Rätsel mit Notizen, Rückgängig, Löschen und einem Hinweis, der eine richtige Zahl zeigt. Das Brett bleibt nur auf der aktuellen Seite."
+  },
+  "fr": {
+    "kicker": "Des sudokus 9×9 à l’infini",
+    "tagline": "Résolvez une nouvelle grille ou le défi du jour dans votre thème préféré.",
+    "play": "Jouer en ligne",
+    "walkthrough": "Essayez les trois premiers gestes",
+    "board": "Essayer un sudoku 9×9",
+    "select": "Sélectionnez une case vide, puis saisissez un chiffre.",
+    "wrong": "Ce chiffre ne convient pas.",
+    "correct": "C’est juste. Continuez !",
+    "complete": "Grille terminée. Une autre partie ?",
+    "reset": "Réinitialiser",
+    "candidates": "Candidats",
+    "gridCell": "Ligne {row}, colonne {col}",
+    "themes": "Choisissez votre thème",
+    "themeNote": "La grille simple est gratuite. Certains décors nécessitent Pro ou un téléchargement.",
+    "dailySample": "Défi du jour",
+    "week": "Cette semaine",
+    "candidatesSample": "Aperçu des candidats",
+    "printSample": "Aperçu avant impression",
+    "comparison": "Jouer dans le navigateur ou sur un appareil Apple",
+    "browser": "Jeu gratuit dans le navigateur",
+    "app": "App Apple",
+    "endTitle": "Accordez-vous une grille de plus.",
+    "endNote": "Gratuit dans le navigateur, sans inscription.",
+    "menu": "Menu",
+    "steps": [
+      [
+        "Repérez les cases liées",
+        "La ligne, la colonne et le bloc 3×3 sont mis en évidence."
+      ],
+      [
+        "Affichez les chiffres possibles",
+        "Activez les candidats pour voir les chiffres encore possibles."
+      ],
+      [
+        "Placez un chiffre",
+        "La grille vous donne un retour immédiat. Terminez-la ou commencez-en une autre."
+      ]
+    ],
+    "themeNames": [
+      "Clair",
+      "Sombre",
+      "Rivière à l'encre",
+      "Dame au jardin",
+      "Abysses bioluminescents",
+      "Paysage bleu-vert"
+    ],
+    "browserBody": "Jouez sur des grilles générées avec notes, annulation, effacement et un indice qui révèle un chiffre correct. La grille est conservée sur la page en cours."
+  },
+  "es": {
+    "kicker": "Sudoku 9×9 sin fin",
+    "tagline": "Resuelve un tablero nuevo o el reto del día con tu tema favorito.",
+    "play": "Jugar en línea",
+    "walkthrough": "Prueba los tres primeros pasos",
+    "board": "Prueba un sudoku 9×9",
+    "select": "Selecciona una casilla vacía e introduce un número.",
+    "wrong": "Ese número no encaja aquí.",
+    "correct": "Correcto. ¡Sigue así!",
+    "complete": "Sudoku resuelto. ¿Otro más?",
+    "reset": "Reiniciar",
+    "candidates": "Candidatos",
+    "gridCell": "Fila {row}, columna {col}",
+    "themes": "Elige tu tema",
+    "themeNote": "El tablero simple es gratis. Algunos diseños requieren Pro o una descarga.",
+    "dailySample": "Reto de hoy",
+    "week": "Esta semana",
+    "candidatesSample": "Vista previa de candidatos",
+    "printSample": "Vista previa de impresión",
+    "comparison": "Juega en tu navegador o en dispositivos Apple",
+    "browser": "Juego gratis en el navegador",
+    "app": "App para Apple",
+    "endTitle": "Haz sitio para otro sudoku.",
+    "endNote": "Gratis en el navegador, sin cuenta.",
+    "menu": "Menú",
+    "steps": [
+      [
+        "Mira las casillas relacionadas",
+        "La fila, la columna y el bloque 3×3 resaltados te indican dónde mirar."
+      ],
+      [
+        "Muestra los números posibles",
+        "Activa los candidatos para ver qué números pueden encajar."
+      ],
+      [
+        "Introduce un número",
+        "Recibe una respuesta al instante. Termina el sudoku o empieza uno nuevo."
+      ]
+    ],
+    "themeNames": [
+      "Claro",
+      "Oscuro",
+      "Río en tinta",
+      "Dama junto al jardín",
+      "Abismo bioluminiscente",
+      "Paisaje azul verdoso"
+    ],
+    "browserBody": "Juega en tableros generados con notas, deshacer, borrar y una pista que revela un número correcto. El tablero se conserva solo en la página actual."
+  },
+  "it": {
+    "kicker": "Sudoku 9×9 senza fine",
+    "tagline": "Risolvi una nuova griglia o la sfida del giorno con il tuo tema preferito.",
+    "play": "Gioca online",
+    "walkthrough": "Prova i primi tre passaggi",
+    "board": "Prova un Sudoku 9×9",
+    "select": "Seleziona una casella vuota e inserisci un numero.",
+    "wrong": "Quel numero qui non va bene.",
+    "correct": "Corretto. Continua!",
+    "complete": "Sudoku risolto. Ne vuoi un altro?",
+    "reset": "Reimposta",
+    "candidates": "Candidati",
+    "gridCell": "Riga {row}, colonna {col}",
+    "themes": "Scegli il tuo tema",
+    "themeNote": "La griglia semplice è gratuita. Alcuni temi richiedono Pro o un download.",
+    "dailySample": "Sfida di oggi",
+    "week": "Questa settimana",
+    "candidatesSample": "Anteprima candidati",
+    "printSample": "Anteprima di stampa",
+    "comparison": "Gioca nel browser o sui dispositivi Apple",
+    "browser": "Gioco gratuito nel browser",
+    "app": "App per Apple",
+    "endTitle": "Trova il tempo per un altro Sudoku.",
+    "endNote": "Gratis nel browser, senza account.",
+    "menu": "Menu",
+    "steps": [
+      [
+        "Individua le celle collegate",
+        "La riga, la colonna e il riquadro 3×3 evidenziati ti indicano dove guardare."
+      ],
+      [
+        "Mostra i numeri possibili",
+        "Attiva i candidati per vedere i numeri che puoi ancora inserire."
+      ],
+      [
+        "Inserisci un numero",
+        "Ricevi un riscontro immediato. Completa la griglia o iniziane una nuova."
+      ]
+    ],
+    "themeNames": [
+      "Chiaro",
+      "Scuro",
+      "Fiume a inchiostro",
+      "Dama alla finestra del giardino",
+      "Abisso bioluminescente",
+      "Paesaggio azzurro-verde"
+    ],
+    "browserBody": "Gioca con griglie generate, note, annullamento, cancellazione e un suggerimento che rivela un numero corretto. La griglia resta solo nella pagina corrente."
+  },
+  "ru": {
+    "kicker": "Бесконечные судоку 9×9",
+    "tagline": "Решите новую головоломку или задачу дня в любимой теме.",
+    "play": "Играть онлайн",
+    "walkthrough": "Попробуйте первые три шага",
+    "board": "Попробовать судоку 9×9",
+    "select": "Выберите пустую клетку и введите цифру.",
+    "wrong": "Эта цифра здесь не подходит.",
+    "correct": "Верно. Продолжайте!",
+    "complete": "Судоку решено. Сыграем ещё?",
+    "reset": "Сбросить",
+    "candidates": "Кандидаты",
+    "gridCell": "Строка {row}, столбец {col}",
+    "themes": "Выберите тему",
+    "themeNote": "Простое поле доступно бесплатно. Для некоторых тем нужны Pro или загрузка.",
+    "dailySample": "Задача дня",
+    "week": "Эта неделя",
+    "candidatesSample": "Просмотр кандидатов",
+    "printSample": "Предпросмотр печати",
+    "comparison": "Играйте в браузере или на устройствах Apple",
+    "browser": "Бесплатная игра в браузере",
+    "app": "Приложение Apple",
+    "endTitle": "Найдите время ещё на одно судоку.",
+    "endNote": "В браузере бесплатно и без регистрации.",
+    "menu": "Меню",
+    "steps": [
+      [
+        "Найдите связанные клетки",
+        "Подсветка показывает строку, столбец и блок 3×3 выбранной клетки."
+      ],
+      [
+        "Посмотрите возможные цифры",
+        "Включите кандидаты, чтобы увидеть допустимые варианты."
+      ],
+      [
+        "Поставьте цифру",
+        "Сразу узнайте результат. Решите эту задачу или начните новую."
+      ]
+    ],
+    "themeNames": [
+      "Светлая",
+      "Тёмная",
+      "Река тушью",
+      "Дама у садового окна",
+      "Биолюминесцентная бездна",
+      "Сине-зелёный пейзаж"
+    ],
+    "browserBody": "Решайте сгенерированные судоку с заметками, отменой, стиранием и подсказкой одной верной цифры. Поле хранится только на открытой странице."
+  },
+  "ar": {
+    "kicker": "ألغاز سودوكو 9×9 بلا نهاية",
+    "tagline": "حلّ لغزًا جديدًا أو جرّب تحدّي اليوم مع المظهر الذي تحبّه.",
+    "play": "العب عبر الإنترنت",
+    "walkthrough": "جرّب الخطوات الثلاث الأولى",
+    "board": "جرّب سودوكو 9×9",
+    "select": "اختر خانة فارغة وأدخل رقمًا.",
+    "wrong": "هذا الرقم لا يناسب الخانة.",
+    "correct": "إجابة صحيحة. تابع!",
+    "complete": "أكملت اللغز. هل تريد لغزًا آخر؟",
+    "reset": "إعادة الضبط",
+    "candidates": "الأرقام المحتملة",
+    "gridCell": "الصف {row}، العمود {col}",
+    "themes": "اختر المظهر الذي يناسبك",
+    "themeNote": "اللوحة البسيطة مجانية. تتطلب بعض المظاهر اشتراك Pro أو تنزيلًا.",
+    "dailySample": "تحدّي اليوم",
+    "week": "هذا الأسبوع",
+    "candidatesSample": "معاينة الأرقام المحتملة",
+    "printSample": "معاينة الطباعة",
+    "comparison": "العب في المتصفح أو على أجهزة Apple",
+    "browser": "لعبة مجانية في المتصفح",
+    "app": "تطبيق Apple",
+    "endTitle": "خصّص وقتًا للغز آخر.",
+    "endNote": "اللعب في المتصفح مجاني ولا يتطلب حسابًا.",
+    "menu": "القائمة",
+    "steps": [
+      [
+        "تفقّد الخانات المرتبطة",
+        "يبرز الصف والعمود والمربع 3×3 لتعرف أين تبحث."
+      ],
+      [
+        "اعرض الأرقام الممكنة",
+        "اعرض الأرقام المحتملة لمعرفة ما يمكن وضعه في الخانة."
+      ],
+      [
+        "أدخل رقمًا",
+        "ستعرف النتيجة فورًا. أكمل اللغز أو ابدأ لغزًا جديدًا."
+      ]
+    ],
+    "themeNames": [
+      "فاتح",
+      "داكن",
+      "نهر بالحبر",
+      "سيدة عند نافذة الحديقة",
+      "الهاوية المتوهجة حيويًا",
+      "منظر أزرق وأخضر"
+    ],
+    "browserBody": "العب ألغازًا مولّدة مع الملاحظات والتراجع والمسح وتلميح يكشف رقمًا صحيحًا. تبقى اللوحة في الصفحة الحالية فقط."
+  }
+}

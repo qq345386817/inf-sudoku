@@ -32,16 +32,9 @@ export function updateProductPages() {
     const directory = path.join(root, folder);
     const baseURL = `${origin}/${folder ? folder + '/' : ''}`;
     runtimeCopy[code] = {continueApple: copy.name, appBody: copy.promo};
-    const platformBody = Object.entries(copy.platforms).map(([platform, body]) => `<article class="feature"><strong>${{ios:'iPhone · iPad', mac:'Mac', tv:'Apple TV'}[platform]}</strong>${paragraph(body)}</article>`).join('');
-    const platformSection = `<!-- APP_PLATFORMS_START -->${section(copy.platformTitle, `<div class="feature-grid">${platformBody}</div>${paragraph(copy.print)}`)}<!-- APP_PLATFORMS_END -->`;
-
+    // refresh-site.mjs renders the localized homepage from these same facts.
     const homeFile = path.join(directory, 'index.html');
     let home = fs.readFileSync(homeFile, 'utf8');
-    home = home.replace(/<p class="lead">[\s\S]*?<\/p>/, `<p class="lead">${escapeHTML(copy.intro)}</p>`);
-    const features = [copy.daily, copy.candidates, copy.themes].map(feature => `<article class="feature"><strong>${escapeHTML(feature.title)}</strong>${paragraph(feature.body)}</article>`).join('');
-    home = home.replace(/(<section class="section">[\s\S]*?<h2>[^<]*<\/h2>)<div class="feature-grid">[\s\S]*?<\/div>/, `$1<div class="feature-grid">${features}</div>`);
-    home = home.replace(/<!-- APP_PLATFORMS_START -->[\s\S]*?<!-- APP_PLATFORMS_END -->\s*/g, '');
-    home = home.replace('<section class="section guides-section">', `${platformSection}\n        <section class="section guides-section">`);
     const appSchema = {
       '@context':'https://schema.org', '@type':'SoftwareApplication', '@id':`${baseURL}#app`,
       name:copy.name, description:copy.promo, url:baseURL, inLanguage:code,
