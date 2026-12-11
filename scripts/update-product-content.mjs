@@ -78,11 +78,11 @@ export function updateProductPages() {
       }
       const main = `${kicker}<h1>${escapeHTML(title)}</h1><p class="lead">${escapeHTML(lead)}</p>${body}${store ? `<p>${store}</p>` : ''}${cta}`;
       html = html.replace(/(<main\b[^>]*>)[\s\S]*?<\/main>/, (_, tag) => `${tag}${main}</main>`);
-      const pageSchema = {'@context':'https://schema.org', '@type':'WebPage', name:title, description:lead, url:`${baseURL}${route}`, inLanguage:code};
+      const pageSchema = {'@type':'WebPage', name:title, description:lead, url:`${baseURL}${route}`, inLanguage:code};
       const structuredData = faq ? {'@context':'https://schema.org', '@graph':[
         pageSchema,
         {'@type':'FAQPage', '@id':`${baseURL}${route}#faq`, inLanguage:code, mainEntity:faq.map(([question, answer]) => ({'@type':'Question', name:question, acceptedAnswer:{'@type':'Answer', text:answer}}))}
-      ]} : pageSchema;
+      ]} : {'@context':'https://schema.org', ...pageSchema};
       html = metadata(html, `${title} | ${copy.name}`, lead, structuredData);
       fs.writeFileSync(file, html);
     }
@@ -93,7 +93,7 @@ export function updateProductPages() {
   sitemap = sitemap.replace(/<url>[\s\S]*?<\/url>/g, entry => {
     const location = entry.match(/<loc>([^<]*)<\/loc>/)?.[1];
     const route = location?.replace(origin, '').split('/').filter(Boolean).at(-1) || '';
-    if (!['', ...Object.keys(productContent.locales).filter(code => code !== 'en'), 'play', 'help', 'daily-sudoku-focus', 'printable-sudoku-puzzles', 'infinite-sudoku-generator'].includes(route)) return entry;
+    if (!['', ...Object.keys(productContent.locales).filter(code => code !== 'en'), 'play', 'help', 'support', 'privacy-policy', 'daily-sudoku-focus', 'printable-sudoku-puzzles', 'infinite-sudoku-generator'].includes(route)) return entry;
     return entry.replace(/\s*<lastmod>[^<]*<\/lastmod>/g, '').replace('</loc>', `</loc>\n    <lastmod>${productContent.updated}</lastmod>`);
   });
   fs.writeFileSync(sitemapFile, sitemap);

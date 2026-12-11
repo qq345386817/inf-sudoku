@@ -10,7 +10,7 @@ const themes = [
   ['garden', 'classical-garden.webp'], ['sea', 'deepsea.webp'], ['landscape', 'green-landscape.webp']
 ];
 const devices = [
-  ['ios', 'iPhone & iPad', [['ios-light', 'iPhone', 414, 900], ['ipad-dark', 'iPad', 626, 900]]],
+  ['ios', 'iPhone · iPad', [['ios-light', 'iPhone', 414, 900], ['ipad-dark', 'iPad', 626, 900]]],
   ['mac', 'Mac', [['mac-main', 'Mac', 1100, 688]]],
   ['tv', 'Apple TV', [['tvos-main', 'Apple TV', 1100, 618]]]
 ];
@@ -102,7 +102,7 @@ export function renderHome({copy, ui, heading, caption, guideHeading, guides, ma
         <div class="lp-candidate-card">
           <button type="button" class="lp-switch" aria-pressed="false" aria-label="${e(ui.candidatesSample)}" data-example disabled><span aria-hidden="true"></span>${e(ui.candidates)}</button>
           ${grid(ui, false, true)}
-          <div class="lp-example-choices" aria-hidden="true">${Array.from({length: 9}, (_, i) => `<span${i === 5 ? ' data-fits' : ''}>${i + 1}</span>`).join('')}</div>
+          <div class="lp-example-choices" dir="ltr" aria-hidden="true">${Array.from({length: 9}, (_, i) => `<span${i === 5 ? ' data-fits' : ''}>${i + 1}</span>`).join('')}</div>
         </div>
       </div>
     </section>

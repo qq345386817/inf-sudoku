@@ -38,7 +38,17 @@ for (const [code, folder, , heading, caption, guideHeading, skip] of locales) {
     const links = [...match[1].matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)]
       .filter(link => !link[1].includes('nav-download'));
     if (links.length !== 5) throw new Error(`Unexpected navigation: ${file}`);
+    const homeText = links[0][2];
     const playText = links[1][2];
+    html = html.replace(/<a class="brand"([^>]*)aria-label="[^"]*"/, `<a class="brand"$1aria-label="Infinity Sudoku 9x9 — ${escapeHTML(homeText)}"`);
+    const pageTitle = html.match(/<title>([\s\S]*?)<\/title>/)?.[1];
+    const pageDesc = html.match(/<meta name="description" content="([^"]*)"/)?.[1];
+    if (pageTitle && !html.includes('name="twitter:title"')) {
+      html = html.replace('</head>', `  <meta name="twitter:title" content="${pageTitle}">\n</head>`);
+    }
+    if (pageDesc && !html.includes('name="twitter:description"')) {
+      html = html.replace('</head>', `  <meta name="twitter:description" content="${pageDesc}">\n</head>`);
+    }
     const nav = links.map(link => {
       const href = link[1].match(/href="([^"]+)"/)[1];
       const current = (route === '' && href === './') || href === route;

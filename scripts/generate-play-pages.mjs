@@ -8,10 +8,10 @@ const appStoreURL = "https://apps.apple.com/app/id6673897515";
 
 const locales = [
   { code: "en", folder: "", name: "English", home: "Home", play: "Play", help: "Help", support: "Support", privacy: "Privacy", language: "Language", title: "Play Sudoku Online | Infinity Sudoku 9x9", description: "Play a fresh 9x9 Sudoku puzzle online for free. Choose Easy, Medium, or Hard, use notes and hints, and start instantly without an account.", heading: "Play Sudoku", intro: "A fresh puzzle, a quiet screen, and no account required.", howTitle: "Sudoku that starts instantly", howBody: "Choose a difficulty and play in your browser. Use Notes for candidates, Hint when you are stuck, or the keyboard for a faster flow. Your board stays only in this page and is not saved.", footer: "Infinity Sudoku 9x9 - a calmer way to play." },
-  { code: "zh-Hans", folder: "zh-Hans", name: "简体中文", home: "首页", play: "在线玩", help: "帮助", support: "支持", privacy: "隐私", language: "语言", title: "在线玩数独 | Infinity Sudoku 9x9", description: "免费在线玩全新的 9x9 数独。选择容易、中等或困难难度，使用候选和提示，无需账户即可开始。", heading: "在线玩数独", intro: "打开即玩，无需账户，也不会保存棋盘记录。", howTitle: "打开网页，立即开始数独", howBody: "选择难度即可在浏览器中游玩。候选模式可以记录数字，卡住时可以使用提示，也支持键盘操作。棋盘只保留在当前页面，不会保存。", footer: "Infinity Sudoku 9x9 - 更安静的数独体验。" },
-  { code: "zh-Hant", folder: "zh-Hant", name: "繁體中文", home: "首頁", play: "線上玩", help: "幫助", support: "支援", privacy: "隱私", language: "語言", title: "線上玩數獨 | Infinity Sudoku 9x9", description: "免費線上玩全新的 9x9 數獨。選擇容易、中等或困難難度，使用候選和提示，無需帳戶即可開始。", heading: "線上玩數獨", intro: "開啟即玩，無需帳戶，也不會儲存棋盤記錄。", howTitle: "開啟網頁，立即開始數獨", howBody: "選擇難度即可在瀏覽器中遊玩。候選模式可記錄數字，卡住時可使用提示，也支援鍵盤操作。棋盤只保留在目前頁面，不會儲存。", footer: "Infinity Sudoku 9x9 - 更安靜的數獨體驗。" },
+  { code: "zh-Hans", folder: "zh-Hans", name: "简体中文", home: "首页", play: "在线玩", help: "帮助", support: "支持", privacy: "隐私", language: "语言", title: "在线玩数独 | Infinity Sudoku 9x9", description: "免费在线玩全新的 9x9 数独。选择简单、中等或困难难度，使用候选和提示，无需账户即可开始。", heading: "在线玩数独", intro: "打开即玩，无需账户，也不会保存棋盘记录。", howTitle: "打开网页，立即开始数独", howBody: "选择难度即可在浏览器中游玩。候选模式可以记录数字，卡住时可以使用提示，也支持键盘操作。棋盘只保留在当前页面，不会保存。", footer: "Infinity Sudoku 9x9 - 更安静的数独体验。" },
+  { code: "zh-Hant", folder: "zh-Hant", name: "繁體中文", home: "首頁", play: "線上玩", help: "幫助", support: "支援", privacy: "隱私", language: "語言", title: "線上玩數獨 | Infinity Sudoku 9x9", description: "免費線上玩全新的 9x9 數獨。選擇簡單、中等或困難難度，使用候選和提示，無需帳戶即可開始。", heading: "線上玩數獨", intro: "開啟即玩，無需帳戶，也不會儲存棋盤記錄。", howTitle: "開啟網頁，立即開始數獨", howBody: "選擇難度即可在瀏覽器中遊玩。候選模式可記錄數字，卡住時可使用提示，也支援鍵盤操作。棋盤只保留在目前頁面，不會儲存。", footer: "Infinity Sudoku 9x9 - 更安靜的數獨體驗。" },
   { code: "ja", folder: "ja", name: "日本語", home: "ホーム", play: "プレイ", help: "ヘルプ", support: "サポート", privacy: "プライバシー", language: "言語", title: "オンライン数独 | Infinity Sudoku 9x9", description: "無料の9x9数独をオンラインでプレイ。初級・中級・上級を選び、メモやヒントを使って、アカウントなしですぐに始められます。", heading: "数独をプレイ", intro: "アカウント不要。開いてすぐに静かな一局を楽しめます。", howTitle: "すぐに始められる数独", howBody: "難易度を選んでブラウザですぐにプレイ。メモ、ヒント、キーボード操作に対応しています。盤面はこのページだけに保持され、保存されません。", footer: "Infinity Sudoku 9x9 - 落ち着いて楽しめる数独。" },
-  { code: "ko", folder: "ko", name: "한국어", home: "홈", play: "플레이", help: "도움말", support: "지원", privacy: "개인정보", language: "언어", title: "온라인 스도쿠 플레이 | Infinity Sudoku 9x9", description: "새로운 9x9 스도쿠를 무료로 온라인에서 즐기세요. 쉬움, 보통, 어려움 난이도와 메모, 힌트를 계정 없이 사용할 수 있습니다.", heading: "스도쿠 플레이", intro: "계정 없이 바로 시작하는 조용한 스도쿠 한 판.", howTitle: "바로 시작하는 스도쿠", howBody: "난이도를 선택해 브라우저에서 플레이하세요. 메모, 힌트, 키보드 입력을 지원합니다. 보드는 현재 페이지에만 유지되며 저장되지 않습니다.", footer: "Infinity Sudoku 9x9 - 더 차분한 스도쿠." },
+  { code: "ko", folder: "ko", name: "한국어", home: "홈", play: "플레이", help: "도움말", support: "지원", privacy: "개인정보", language: "언어", title: "온라인 스도쿠 플레이 | Infinity Sudoku 9x9", description: "새로운 9x9 스도쿠를 무료로 온라인에서 즐기세요. 초급, 중급, 고급 난이도와 메모, 힌트를 계정 없이 사용할 수 있습니다.", heading: "스도쿠 플레이", intro: "계정 없이 바로 시작하는 조용한 스도쿠 한 판.", howTitle: "바로 시작하는 스도쿠", howBody: "난이도를 선택해 브라우저에서 플레이하세요. 메모, 힌트, 키보드 입력을 지원합니다. 보드는 현재 페이지에만 유지되며 저장되지 않습니다.", footer: "Infinity Sudoku 9x9 - 더 차분한 스도쿠." },
   { code: "de", folder: "de", name: "Deutsch", home: "Start", play: "Spielen", help: "Hilfe", support: "Support", privacy: "Datenschutz", language: "Sprache", title: "Sudoku online spielen | Infinity Sudoku 9x9", description: "Spiele kostenlos ein neues 9x9-Sudoku online. Wähle Leicht, Mittel oder Schwer und nutze Notizen und Hinweise ganz ohne Konto.", heading: "Sudoku spielen", intro: "Ein neues Rätsel, ein ruhiger Bildschirm und kein Konto nötig.", howTitle: "Sudoku, das sofort startet", howBody: "Wähle eine Schwierigkeit und spiele im Browser. Nutze Notizen, Hinweise oder die Tastatur. Das Spielfeld bleibt nur auf dieser Seite und wird nicht gespeichert.", footer: "Infinity Sudoku 9x9 - entspannter Sudoku spielen." },
   { code: "fr", folder: "fr", name: "Français", home: "Accueil", play: "Jouer", help: "Aide", support: "Assistance", privacy: "Confidentialité", language: "Langue", title: "Jouer au Sudoku en ligne | Infinity Sudoku 9x9", description: "Jouez gratuitement à une nouvelle grille de Sudoku 9x9. Choisissez Facile, Moyen ou Difficile et utilisez les notes et indices sans créer de compte.", heading: "Jouer au Sudoku", intro: "Une nouvelle grille, un écran paisible et aucun compte requis.", howTitle: "Un Sudoku qui démarre instantanément", howBody: "Choisissez une difficulté et jouez dans votre navigateur. Utilisez les notes, un indice ou le clavier. Votre grille reste uniquement sur cette page et n’est pas enregistrée.", footer: "Infinity Sudoku 9x9 - une façon plus calme de jouer." },
   { code: "es", folder: "es", name: "Español", home: "Inicio", play: "Jugar", help: "Ayuda", support: "Soporte", privacy: "Privacidad", language: "Idioma", title: "Jugar Sudoku online | Infinity Sudoku 9x9", description: "Juega gratis a un nuevo Sudoku 9x9 online. Elige Fácil, Medio o Difícil y usa notas y pistas sin crear una cuenta.", heading: "Jugar Sudoku", intro: "Un tablero nuevo, una pantalla tranquila y sin necesidad de cuenta.", howTitle: "Sudoku listo al instante", howBody: "Elige una dificultad y juega en el navegador. Usa notas, pistas o el teclado. El tablero solo permanece en esta página y no se guarda.", footer: "Infinity Sudoku 9x9 - una forma más tranquila de jugar." },
@@ -45,7 +45,7 @@ const seoContent = {
     overview: "直接在浏览器中开始一道全新生成的经典数独。每道题均采用标准 9x9 宫格并且只有一个解，无需注册、无需下载，也不会保存历史记录。",
     featuresTitle: "按自己的方式解题",
     features: [
-      ["三种难度", "从容易开始，继续挑战中等，或选择给定数字更少的困难模式。"],
+      ["三种难度", "从简单开始，继续挑战中等，或选择给定数字更少的困难模式。"],
       ["候选与提示", "在空格中记录候选数字，也可以撤销、擦除，卡住时揭示一个正确数字。"],
       ["触控与键盘", "可以点击或触摸格子，也可在桌面设备上使用数字键和方向键快速操作。"],
     ],
@@ -56,7 +56,7 @@ const seoContent = {
       ["App 版还有哪些功能？", productContent.locales["zh-Hans"].web],
     ],
     ctaTitle: "在线玩数独",
-    ctaBody: "在浏览器中免费开始一道 9x9 数独，可选容易、中等或困难难度，无需账户。",
+    ctaBody: "在浏览器中免费开始一道 9x9 数独，可选简单、中等或困难难度，无需账户。",
     ctaLink: "开始一局",
   },
   "zh-Hant": {
@@ -64,7 +64,7 @@ const seoContent = {
     overview: "直接在瀏覽器中開始一道全新產生的經典數獨。每道題均採用標準 9x9 宮格並且只有一個解，無需註冊、無需下載，也不會儲存歷史記錄。",
     featuresTitle: "用自己的方式解題",
     features: [
-      ["三種難度", "從容易開始，繼續挑戰中等，或選擇已知數字更少的困難模式。"],
+      ["三種難度", "從簡單開始，繼續挑戰中等，或選擇已知數字更少的困難模式。"],
       ["候選與提示", "在空格中記錄候選數字，也可以復原、清除，卡住時揭示一個正確數字。"],
       ["觸控與鍵盤", "可以點擊或觸控格子，也可在桌面裝置上使用數字鍵和方向鍵快速操作。"],
     ],
@@ -75,7 +75,7 @@ const seoContent = {
       ["App 版還有哪些功能？", productContent.locales["zh-Hant"].web],
     ],
     ctaTitle: "線上玩數獨",
-    ctaBody: "在瀏覽器中免費開始一道 9x9 數獨，可選容易、中等或困難難度，無需帳戶。",
+    ctaBody: "在瀏覽器中免費開始一道 9x9 數獨，可選簡單、中等或困難難度，無需帳戶。",
     ctaLink: "開始一局",
   },
   ja: {
@@ -102,7 +102,7 @@ const seoContent = {
     overview: "브라우저에서 새로 생성된 클래식 스도쿠를 바로 플레이하세요. 각 퍼즐은 표준 9x9 보드와 하나의 해답을 가지며 가입, 다운로드, 기록 저장이 필요 없습니다.",
     featuresTitle: "원하는 방식으로 풀기",
     features: [
-      ["세 가지 난이도", "쉬움으로 시작하고 보통으로 올라가거나, 주어진 숫자가 더 적은 어려움을 선택하세요."],
+      ["세 가지 난이도", "초급으로 시작하고 중급으로 올라가거나, 주어진 숫자가 더 적은 고급을 선택하세요."],
       ["메모와 힌트", "빈 칸에 후보 숫자를 적고 실행 취소와 지우기를 사용하거나 막힐 때 정답 하나를 확인할 수 있습니다."],
       ["터치와 키보드", "화면에서 칸을 선택하거나 데스크톱에서 숫자 키와 방향키로 빠르게 조작할 수 있습니다."],
     ],
@@ -113,7 +113,7 @@ const seoContent = {
       ["앱에는 어떤 기능이 있나요?", productContent.locales["ko"].web],
     ],
     ctaTitle: "온라인 스도쿠 플레이",
-    ctaBody: "쉬움, 보통, 어려움 중에서 선택해 무료 9x9 스도쿠를 브라우저에서 시작하세요. 계정은 필요하지 않습니다.",
+    ctaBody: "초급, 중급, 고급 중에서 선택해 무료 9x9 스도쿠를 브라우저에서 시작하세요. 계정은 필요하지 않습니다.",
     ctaLink: "퍼즐 시작",
   },
   de: {
@@ -248,12 +248,52 @@ function languageOptions(current, prefix) {
   }).join("");
 }
 
+const ogLocales = {
+  en: "en_US", "zh-Hans": "zh_CN", "zh-Hant": "zh_TW", ja: "ja_JP", ko: "ko_KR",
+  de: "de_DE", fr: "fr_FR", es: "es_ES", it: "it_IT", ru: "ru_RU", ar: "ar_SA"
+};
+const noscriptCopy = {
+  en: "JavaScript is required to play Sudoku in the browser.",
+  "zh-Hans": "需要在浏览器中启用 JavaScript 才能在线玩数独。",
+  "zh-Hant": "需要在瀏覽器中啟用 JavaScript 才能線上玩數獨。",
+  ja: "ブラウザで数独をプレイするには JavaScript を有効にしてください。",
+  ko: "브라우저에서 스도쿠를 플레이하려면 JavaScript가 필요합니다.",
+  de: "Für das Sudoku-Spiel im Browser ist JavaScript erforderlich.",
+  fr: "JavaScript est requis pour jouer au Sudoku dans le navigateur.",
+  es: "Se necesita JavaScript para jugar al Sudoku en el navegador.",
+  it: "Per giocare a Sudoku nel browser è necessario JavaScript.",
+  ru: "Для игры в судоку в браузере требуется JavaScript.",
+  ar: "يلزم تفعيل JavaScript للعب سودوكو في المتصفح."
+};
+const gameScriptSource = fs.readFileSync(path.join(root, "scripts/sudoku-game.js"), "utf8");
+function gameLabels(code) {
+  const block = gameScriptSource.match(new RegExp(`(?:^|\\n)    (?:"${code}"|${code}): \\{([\\s\\S]*?)\\n    \\}`))?.[1] || "";
+  const pick = (key, fallback) => block.match(new RegExp(`${key}: "([^"]*)"`))?.[1] || fallback;
+  return {
+    easy: pick("easy", "Easy"),
+    medium: pick("medium", "Medium"),
+    hard: pick("hard", "Hard"),
+    difficulty: pick("difficulty", "Difficulty"),
+    numberInput: pick("numberInput", "Number input"),
+    tools: pick("tools", "Tools"),
+    undo: pick("undo", "Undo"),
+    notes: pick("notes", "Notes"),
+    erase: pick("erase", "Erase"),
+    hint: pick("hint", "Hint"),
+    newPuzzle: pick("newPuzzle", "New puzzle"),
+    complete: pick("complete", "Puzzle complete"),
+    download: pick("download", "Download on the App Store"),
+    boardLabel: pick("boardLabel", "Sudoku puzzle"),
+  };
+}
+
 function pageHTML(locale) {
   const prefix = locale.folder ? "../" : "";
   const homeHref = locale.folder ? `../${locale.folder}/` : "./";
   const dir = locale.dir ? ` dir="${locale.dir}"` : "";
   const content = seoContent[locale.code];
   const product = productContent.locales[locale.code];
+  const labels = gameLabels(locale.code);
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
@@ -303,7 +343,10 @@ function pageHTML(locale) {
   <meta property="og:type" content="website">
   <meta property="og:url" content="${pageURL(locale)}">
   <meta property="og:image" content="https://inf-sudoku.luopeike.com/favicon/android-chrome-512x512.png">
+  <meta property="og:locale" content="${ogLocales[locale.code] || "en_US"}">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${escapeHTML(locale.title)}">
+  <meta name="twitter:description" content="${escapeHTML(locale.description)}">
   <meta name="twitter:image" content="https://inf-sudoku.luopeike.com/favicon/android-chrome-512x512.png">
   <link rel="canonical" href="${pageURL(locale)}">
 ${alternateLinks()}
@@ -332,36 +375,36 @@ ${JSON.stringify(structuredData, null, 2)}
       <main id="sudoku-game" class="game-layout game-loading">
         <section class="game-stage" aria-labelledby="play-heading">
           <div class="board-frame">
-            <div id="sudoku-board" class="game-board" role="grid" aria-label="Sudoku puzzle"></div>
+            <div id="sudoku-board" class="game-board" role="grid" aria-label="${escapeHTML(labels.boardLabel)}"></div>
           </div>
         </section>
         <aside class="game-controls">
           <h1 id="play-heading" data-i18n="playTitle">${locale.heading}</h1>
           <p class="game-intro" data-i18n="intro">${locale.intro}</p>
-          <div class="game-status" aria-live="polite">
-            <span><svg class="status-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14h3v6H4Zm6 0V9h3v11h-3Zm6 0V4h3v16h-3Z" fill="currentColor"/></svg><span id="game-level">Medium</span></span>
+          <div class="game-status">
+            <span><svg class="status-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14h3v6H4Zm6 0V9h3v11h-3Zm6 0V4h3v16h-3Z" fill="currentColor"/></svg><span id="game-level" aria-live="polite">${escapeHTML(labels.medium)}</span></span>
             <span><svg class="status-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/></svg><span id="game-timer">00:00</span></span>
           </div>
-          <div class="difficulty-control" role="group" aria-label="Difficulty" data-i18n-label="difficulty">
-            <button class="difficulty-button" type="button" data-difficulty="easy" aria-pressed="false" data-i18n="easy">Easy</button>
-            <button class="difficulty-button" type="button" data-difficulty="medium" aria-pressed="true" data-i18n="medium">Medium</button>
-            <button class="difficulty-button" type="button" data-difficulty="hard" aria-pressed="false" data-i18n="hard">Hard</button>
+          <div class="difficulty-control" role="group" aria-label="${escapeHTML(labels.difficulty)}" data-i18n-label="difficulty">
+            <button class="difficulty-button" type="button" data-difficulty="easy" aria-pressed="false" data-i18n="easy">${escapeHTML(labels.easy)}</button>
+            <button class="difficulty-button" type="button" data-difficulty="medium" aria-pressed="true" data-i18n="medium">${escapeHTML(labels.medium)}</button>
+            <button class="difficulty-button" type="button" data-difficulty="hard" aria-pressed="false" data-i18n="hard">${escapeHTML(labels.hard)}</button>
           </div>
-          <div class="number-pad" role="group" aria-label="Number input" data-i18n-label="numberInput">
+          <div class="number-pad" role="group" aria-label="${escapeHTML(labels.numberInput)}" data-i18n-label="numberInput">
             ${[1, 2, 3, 4, 5, 6, 7, 8, 9].map((number) => `<button class="number-button" type="button" data-number="${number}" aria-label="${number}">${number}</button>`).join("\n            ")}
           </div>
-          <div class="tool-row" role="group" aria-label="Tools">
-            <button class="tool-button" type="button" data-action="undo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 7-5 5 5 5"/><path d="M5 12h8a6 6 0 0 1 6 6"/></svg><span data-i18n="undo">Undo</span></button>
-            <button class="tool-button" type="button" data-action="notes" aria-pressed="false"><span class="mode-dot"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Z"/><path d="m14.8 6.4 3 3"/></svg><span data-i18n="notes">Notes</span></button>
-            <button class="tool-button" type="button" data-action="erase"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 15 8.8-8.8a2 2 0 0 1 2.8 0l2.2 2.2a2 2 0 0 1 0 2.8L9 20H5l-2-2 1-3Z"/><path d="m10 19-5-5"/></svg><span data-i18n="erase">Erase</span></button>
-            <button class="tool-button" type="button" data-action="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M8.5 14.5A7 7 0 1 1 15.5 14.5C14.5 15.3 14 16 14 17h-4c0-1-.5-1.7-1.5-2.5Z"/></svg><span data-i18n="hint">Hint</span></button>
+          <div class="tool-row" role="group" aria-label="${escapeHTML(labels.tools)}" data-i18n-label="tools">
+            <button class="tool-button" type="button" data-action="undo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 7-5 5 5 5"/><path d="M5 12h8a6 6 0 0 1 6 6"/></svg><span data-i18n="undo">${escapeHTML(labels.undo)}</span></button>
+            <button class="tool-button" type="button" data-action="notes" aria-pressed="false"><span class="mode-dot"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Z"/><path d="m14.8 6.4 3 3"/></svg><span data-i18n="notes">${escapeHTML(labels.notes)}</span></button>
+            <button class="tool-button" type="button" data-action="erase"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 15 8.8-8.8a2 2 0 0 1 2.8 0l2.2 2.2a2 2 0 0 1 0 2.8L9 20H5l-2-2 1-3Z"/><path d="m10 19-5-5"/></svg><span data-i18n="erase">${escapeHTML(labels.erase)}</span></button>
+            <button class="tool-button" type="button" data-action="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M8.5 14.5A7 7 0 1 1 15.5 14.5C14.5 15.3 14 16 14 17h-4c0-1-.5-1.7-1.5-2.5Z"/></svg><span data-i18n="hint">${escapeHTML(labels.hint)}</span></button>
           </div>
-          <button class="new-game-button" type="button" data-action="new" data-i18n="newPuzzle">New puzzle</button>
+          <button class="new-game-button" type="button" data-action="new" data-i18n="newPuzzle">${escapeHTML(labels.newPuzzle)}</button>
           <p id="game-message" class="game-message" role="status" aria-live="polite"></p>
-          <div id="completion-panel" class="completion-panel" role="status" hidden><strong data-i18n="complete">Puzzle complete</strong><p id="completion-text"></p></div>
+          <div id="completion-panel" class="completion-panel" role="status" hidden><strong data-i18n="complete">${escapeHTML(labels.complete)}</strong><p id="completion-text"></p></div>
           <div class="native-promo">
             <img src="${prefix}favicon/apple-touch-icon.png" alt="">
-            <div><strong data-i18n="continueApple">${escapeHTML(product.name)}</strong><p data-i18n="appBody">${escapeHTML(product.promo)}</p><a class="button primary store" href="${appStoreURL}" target="_blank" rel="noopener"><img class="store-icon" src="${prefix}images/app-store-icon.svg" alt=""><span data-i18n="download">Download on the App Store</span></a></div>
+            <div><strong data-i18n="continueApple">${escapeHTML(product.name)}</strong><p data-i18n="appBody">${escapeHTML(product.promo)}</p><a class="button primary store" href="${appStoreURL}" target="_blank" rel="noopener"><img class="store-icon" src="${prefix}images/app-store-icon.svg" alt=""><span data-i18n="download">${escapeHTML(labels.download)}</span></a></div>
           </div>
         </aside>
       </main>
@@ -370,7 +413,7 @@ ${JSON.stringify(structuredData, null, 2)}
         <div class="play-guide" aria-labelledby="play-features-heading"><h2 id="play-features-heading">${content.featuresTitle}</h2><div class="play-feature-grid">${content.features.map(([title, body]) => `<article><h3>${title}</h3><p>${body}</p></article>`).join("")}</div></div>
         <div class="play-faq" aria-labelledby="play-faq-heading"><h2 id="play-faq-heading">${content.faqTitle}</h2>${content.faqs.map(([question, answer]) => `<details><summary>${question}</summary><p>${answer}</p></details>`).join("")}</div>
       </section>
-      <noscript><section class="section"><p>JavaScript is required to play Sudoku in the browser.</p></section></noscript>
+      <noscript><section class="section"><p>${escapeHTML(noscriptCopy[locale.code] || noscriptCopy.en)}</p></section></noscript>
       <footer class="footer">${locale.footer}</footer>
     </div>
   </div>
@@ -421,8 +464,8 @@ function writeLlmsFile() {
 - ${product.intro}
 - ${product.daily.body}
 - ${product.history}
-- ${product.candidates.body} Candidate help narrows possible numbers; it is not editable pencil notes or a step-by-step solver.
-- ${product.themes.body}
+- ${product.candidates.body} Candidate help narrows possible numbers; it is not editable pencil notes or a step-by-step solver. Explain a Move highlights one cell when a single candidate fits.
+- ${product.themes.body} Offline theme previews are available after solving a puzzle.
 - ${product.print}
 - ${product.platforms.mac}
 - ${product.platforms.tv}

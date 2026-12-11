@@ -4,7 +4,7 @@
   const translations = {
     en: {
       playTitle: "Play Sudoku", intro: "A fresh puzzle, a quiet screen, and no account required.", easy: "Easy", medium: "Medium", hard: "Hard",
-      difficulty: "Difficulty", numberInput: "Number input", undo: "Undo", notes: "Notes", erase: "Erase", hint: "Hint", newPuzzle: "New puzzle",
+      difficulty: "Difficulty", numberInput: "Number input", tools: "Tools", undo: "Undo", notes: "Notes", erase: "Erase", hint: "Hint", newPuzzle: "New puzzle",
       download: "Download on the App Store",
       boardLabel: "Sudoku puzzle", ready: "Select a cell, then enter a number.", generating: "Preparing a fresh puzzle…", noUndo: "Nothing to undo yet.",
       chooseCell: "Choose an empty cell first.", noteOn: "Notes are on.", noteOff: "Notes are off.", hintPlaced: "A correct number was revealed.",
@@ -12,8 +12,8 @@
       fixedCell: "fixed", editableCell: "editable", empty: "empty", value: "value", candidates: "notes", row: "row", column: "column"
     },
     "zh-Hans": {
-      playTitle: "在线玩数独", intro: "打开即玩，无需账户，也不会保存棋盘记录。", easy: "容易", medium: "中等", hard: "困难",
-      difficulty: "难度", numberInput: "数字输入", undo: "撤销", notes: "候选", erase: "擦除", hint: "提示", newPuzzle: "新棋盘",
+      playTitle: "在线玩数独", intro: "打开即玩，无需账户，也不会保存棋盘记录。", easy: "简单", medium: "中等", hard: "困难",
+      difficulty: "难度", numberInput: "数字输入", tools: "工具", undo: "撤销", notes: "候选", erase: "擦除", hint: "提示", newPuzzle: "新棋盘",
       download: "在 App Store 下载",
       boardLabel: "数独棋盘", ready: "选择一个格子，然后输入数字。", generating: "正在生成新棋盘…", noUndo: "暂无可撤销的操作。",
       chooseCell: "请先选择一个空格。", noteOn: "候选模式已开启。", noteOff: "候选模式已关闭。", hintPlaced: "已填入一个正确数字。",
@@ -21,8 +21,8 @@
       fixedCell: "固定数字", editableCell: "可填写", empty: "空", value: "数字", candidates: "候选", row: "行", column: "列"
     },
     "zh-Hant": {
-      playTitle: "線上玩數獨", intro: "開啟即玩，無需帳戶，也不會儲存棋盤記錄。", easy: "容易", medium: "中等", hard: "困難",
-      difficulty: "難度", numberInput: "數字輸入", undo: "復原", notes: "候選", erase: "清除", hint: "提示", newPuzzle: "新棋盤",
+      playTitle: "線上玩數獨", intro: "開啟即玩，無需帳戶，也不會儲存棋盤記錄。", easy: "簡單", medium: "中等", hard: "困難",
+      difficulty: "難度", numberInput: "數字輸入", tools: "工具", undo: "復原", notes: "候選", erase: "清除", hint: "提示", newPuzzle: "新棋盤",
       download: "在 App Store 下載",
       boardLabel: "數獨棋盤", ready: "選擇一個格子，然後輸入數字。", generating: "正在產生新棋盤…", noUndo: "暫無可復原的操作。",
       chooseCell: "請先選擇一個空格。", noteOn: "候選模式已開啟。", noteOff: "候選模式已關閉。", hintPlaced: "已填入一個正確數字。",
@@ -31,7 +31,7 @@
     },
     ja: {
       playTitle: "数独をプレイ", intro: "アカウント不要。開いてすぐに静かな一局を楽しめます。", easy: "初級", medium: "中級", hard: "上級",
-      difficulty: "難易度", numberInput: "数字入力", undo: "元に戻す", notes: "メモ", erase: "消去", hint: "ヒント", newPuzzle: "新しい問題",
+      difficulty: "難易度", numberInput: "数字入力", tools: "ツール", undo: "元に戻す", notes: "メモ", erase: "消去", hint: "ヒント", newPuzzle: "新しい問題",
       download: "App Storeからダウンロード",
       boardLabel: "数独盤", ready: "マスを選んで数字を入力してください。", generating: "新しい問題を準備中…", noUndo: "元に戻せる操作はありません。",
       chooseCell: "先に空いているマスを選んでください。", noteOn: "メモがオンです。", noteOff: "メモがオフです。", hintPlaced: "正しい数字を1つ表示しました。",
@@ -39,8 +39,8 @@
       fixedCell: "固定", editableCell: "入力可能", empty: "空", value: "数字", candidates: "メモ", row: "行", column: "列"
     },
     ko: {
-      playTitle: "스도쿠 플레이", intro: "계정 없이 바로 시작하는 조용한 스도쿠 한 판.", easy: "쉬움", medium: "보통", hard: "어려움",
-      difficulty: "난이도", numberInput: "숫자 입력", undo: "실행 취소", notes: "메모", erase: "지우기", hint: "힌트", newPuzzle: "새 퍼즐",
+      playTitle: "스도쿠 플레이", intro: "계정 없이 바로 시작하는 조용한 스도쿠 한 판.", easy: "초급", medium: "중급", hard: "고급",
+      difficulty: "난이도", numberInput: "숫자 입력", tools: "도구", undo: "실행 취소", notes: "메모", erase: "지우기", hint: "힌트", newPuzzle: "새 퍼즐",
       download: "App Store에서 다운로드",
       boardLabel: "스도쿠 보드", ready: "칸을 선택하고 숫자를 입력하세요.", generating: "새 퍼즐을 준비하는 중…", noUndo: "취소할 동작이 없습니다.",
       chooseCell: "빈 칸을 먼저 선택하세요.", noteOn: "메모가 켜졌습니다.", noteOff: "메모가 꺼졌습니다.", hintPlaced: "정답 숫자 하나를 표시했습니다.",
@@ -49,7 +49,7 @@
     },
     de: {
       playTitle: "Sudoku spielen", intro: "Ein neues Rätsel, ein ruhiger Bildschirm und kein Konto nötig.", easy: "Leicht", medium: "Mittel", hard: "Schwer",
-      difficulty: "Schwierigkeit", numberInput: "Zahleneingabe", undo: "Zurück", notes: "Notizen", erase: "Löschen", hint: "Hinweis", newPuzzle: "Neues Rätsel",
+      difficulty: "Schwierigkeit", numberInput: "Zahleneingabe", tools: "Werkzeuge", undo: "Zurück", notes: "Notizen", erase: "Löschen", hint: "Hinweis", newPuzzle: "Neues Rätsel",
       download: "Im App Store laden",
       boardLabel: "Sudoku-Raster", ready: "Wähle ein Feld und gib eine Zahl ein.", generating: "Ein neues Rätsel wird vorbereitet…", noUndo: "Noch nichts zum Rückgängigmachen.",
       chooseCell: "Wähle zuerst ein leeres Feld.", noteOn: "Notizen sind aktiviert.", noteOff: "Notizen sind deaktiviert.", hintPlaced: "Eine richtige Zahl wurde aufgedeckt.",
@@ -58,7 +58,7 @@
     },
     fr: {
       playTitle: "Jouer au Sudoku", intro: "Une nouvelle grille, un écran paisible et aucun compte requis.", easy: "Facile", medium: "Moyen", hard: "Difficile",
-      difficulty: "Difficulté", numberInput: "Saisie des chiffres", undo: "Annuler", notes: "Notes", erase: "Effacer", hint: "Indice", newPuzzle: "Nouvelle grille",
+      difficulty: "Difficulté", numberInput: "Saisie des chiffres", tools: "Outils", undo: "Annuler", notes: "Notes", erase: "Effacer", hint: "Indice", newPuzzle: "Nouvelle grille",
       download: "Télécharger sur l’App Store",
       boardLabel: "Grille de Sudoku", ready: "Sélectionnez une case, puis saisissez un chiffre.", generating: "Préparation d’une nouvelle grille…", noUndo: "Rien à annuler pour le moment.",
       chooseCell: "Choisissez d’abord une case vide.", noteOn: "Les notes sont activées.", noteOff: "Les notes sont désactivées.", hintPlaced: "Un chiffre correct a été révélé.",
@@ -67,7 +67,7 @@
     },
     es: {
       playTitle: "Jugar Sudoku", intro: "Un tablero nuevo, una pantalla tranquila y sin necesidad de cuenta.", easy: "Fácil", medium: "Medio", hard: "Difícil",
-      difficulty: "Dificultad", numberInput: "Entrada de números", undo: "Deshacer", notes: "Notas", erase: "Borrar", hint: "Pista", newPuzzle: "Nuevo tablero",
+      difficulty: "Dificultad", numberInput: "Entrada de números", tools: "Herramientas", undo: "Deshacer", notes: "Notas", erase: "Borrar", hint: "Pista", newPuzzle: "Nuevo tablero",
       download: "Descargar en App Store",
       boardLabel: "Tablero de Sudoku", ready: "Elige una casilla e introduce un número.", generating: "Preparando un tablero nuevo…", noUndo: "Todavía no hay nada que deshacer.",
       chooseCell: "Elige primero una casilla vacía.", noteOn: "Las notas están activadas.", noteOff: "Las notas están desactivadas.", hintPlaced: "Se ha revelado un número correcto.",
@@ -76,7 +76,7 @@
     },
     it: {
       playTitle: "Gioca a Sudoku", intro: "Un nuovo schema, uno schermo tranquillo e nessun account richiesto.", easy: "Facile", medium: "Medio", hard: "Difficile",
-      difficulty: "Difficoltà", numberInput: "Inserimento numeri", undo: "Annulla", notes: "Note", erase: "Cancella", hint: "Suggerimento", newPuzzle: "Nuovo schema",
+      difficulty: "Difficoltà", numberInput: "Inserimento numeri", tools: "Strumenti", undo: "Annulla", notes: "Note", erase: "Cancella", hint: "Suggerimento", newPuzzle: "Nuovo schema",
       download: "Scarica su App Store",
       boardLabel: "Griglia Sudoku", ready: "Seleziona una casella e inserisci un numero.", generating: "Preparazione di un nuovo schema…", noUndo: "Niente da annullare per ora.",
       chooseCell: "Seleziona prima una casella vuota.", noteOn: "Le note sono attive.", noteOff: "Le note sono disattivate.", hintPlaced: "È stato rivelato un numero corretto.",
@@ -85,7 +85,7 @@
     },
     ru: {
       playTitle: "Играть в судоку", intro: "Новая головоломка, спокойный экран и никакой регистрации.", easy: "Легко", medium: "Средне", hard: "Сложно",
-      difficulty: "Сложность", numberInput: "Ввод цифр", undo: "Отменить", notes: "Заметки", erase: "Стереть", hint: "Подсказка", newPuzzle: "Новая игра",
+      difficulty: "Сложность", numberInput: "Ввод цифр", tools: "Инструменты", undo: "Отменить", notes: "Заметки", erase: "Стереть", hint: "Подсказка", newPuzzle: "Новая игра",
       download: "Загрузить в App Store",
       boardLabel: "Поле судоку", ready: "Выберите клетку и введите цифру.", generating: "Готовим новую головоломку…", noUndo: "Отменять пока нечего.",
       chooseCell: "Сначала выберите пустую клетку.", noteOn: "Заметки включены.", noteOff: "Заметки выключены.", hintPlaced: "Открыта одна правильная цифра.",
@@ -94,7 +94,7 @@
     },
     ar: {
       playTitle: "العب سودوكو", intro: "لغز جديد وشاشة هادئة من دون الحاجة إلى حساب.", easy: "سهل", medium: "متوسط", hard: "صعب",
-      difficulty: "الصعوبة", numberInput: "إدخال الأرقام", undo: "تراجع", notes: "ملاحظات", erase: "مسح", hint: "تلميح", newPuzzle: "لغز جديد",
+      difficulty: "الصعوبة", numberInput: "إدخال الأرقام", tools: "الأدوات", undo: "تراجع", notes: "ملاحظات", erase: "مسح", hint: "تلميح", newPuzzle: "لغز جديد",
       download: "تنزيل من App Store",
       boardLabel: "لوحة سودوكو", ready: "اختر خانة ثم أدخل رقمًا.", generating: "جارٍ إعداد لغز جديد…", noUndo: "لا يوجد ما يمكن التراجع عنه بعد.",
       chooseCell: "اختر خانة فارغة أولًا.", noteOn: "وضع الملاحظات مفعّل.", noteOff: "وضع الملاحظات متوقف.", hintPlaced: "تم إظهار رقم صحيح.",
@@ -298,47 +298,57 @@
   }
 
   function render() {
+    const hadBoardFocus = boardElement.contains(document.activeElement);
     const selectedValue = selectedIndex >= 0 ? values[selectedIndex] : 0;
     const selectedRow = selectedIndex >= 0 ? Math.floor(selectedIndex / 9) : -1;
     const selectedColumn = selectedIndex >= 0 ? selectedIndex % 9 : -1;
     const selectedBox = selectedIndex >= 0 ? Math.floor(selectedRow / 3) * 3 + Math.floor(selectedColumn / 3) : -1;
     const fragment = document.createDocumentFragment();
 
-    for (let index = 0; index < 81; index += 1) {
-      const row = Math.floor(index / 9);
-      const column = index % 9;
-      const box = Math.floor(row / 3) * 3 + Math.floor(column / 3);
-      const button = document.createElement("button");
-      button.type = "button";
-      button.className = "sudoku-cell";
-      button.dataset.index = String(index);
-      button.setAttribute("role", "gridcell");
-      button.setAttribute("aria-label", cellLabel(index));
-      button.setAttribute("aria-selected", index === selectedIndex ? "true" : "false");
-      if (row === selectedRow || column === selectedColumn || box === selectedBox) button.classList.add("is-peer");
-      if (selectedValue && values[index] === selectedValue) button.classList.add("is-same");
-      if (index === selectedIndex) button.classList.add("is-selected");
-      if (puzzle[index] !== 0) button.classList.add("is-fixed");
-      else if (values[index] !== 0) button.classList.add("is-user");
-      if (values[index] !== 0 && puzzle[index] === 0 && values[index] !== solution[index]) button.classList.add("is-wrong");
-      if (values[index] !== 0) button.textContent = String(values[index]);
-      else if (notes[index].size) button.append(makeNotes(index));
-      fragment.append(button);
+    for (let row = 0; row < 9; row += 1) {
+      const rowElement = document.createElement("div");
+      rowElement.className = "game-board-row";
+      rowElement.setAttribute("role", "row");
+      for (let column = 0; column < 9; column += 1) {
+        const index = row * 9 + column;
+        const box = Math.floor(row / 3) * 3 + Math.floor(column / 3);
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "sudoku-cell";
+        button.dataset.index = String(index);
+        button.setAttribute("role", "gridcell");
+        button.setAttribute("aria-label", cellLabel(index));
+        button.setAttribute("aria-selected", index === selectedIndex ? "true" : "false");
+        button.tabIndex = index === selectedIndex || (selectedIndex < 0 && index === 0) ? 0 : -1;
+        if (row === selectedRow || column === selectedColumn || box === selectedBox) button.classList.add("is-peer");
+        if (selectedValue && values[index] === selectedValue) button.classList.add("is-same");
+        if (index === selectedIndex) button.classList.add("is-selected");
+        if (puzzle[index] !== 0) button.classList.add("is-fixed");
+        else if (values[index] !== 0) button.classList.add("is-user");
+        if (values[index] !== 0 && puzzle[index] === 0 && values[index] !== solution[index]) button.classList.add("is-wrong");
+        if (values[index] !== 0) button.textContent = String(values[index]);
+        else if (notes[index].size) button.append(makeNotes(index));
+        rowElement.append(button);
+      }
+      fragment.append(rowElement);
     }
     boardElement.replaceChildren(fragment);
+    if (hadBoardFocus && selectedIndex >= 0) {
+      boardElement.querySelector(`[data-index="${selectedIndex}"]`)?.focus({ preventScroll: true });
+    }
     undoButton.disabled = undoStack.length === 0;
     notesButton.setAttribute("aria-pressed", notesMode ? "true" : "false");
     document.querySelectorAll(".number-button").forEach((button) => {
       const number = Number(button.dataset.number);
       button.classList.toggle("is-active", selectedValue === number);
-      button.disabled = values.filter((value) => value === number).length >= 9;
+      button.disabled = values.filter((value, index) => value === number && solution[index] === number).length >= 9;
     });
   }
 
   function selectCell(index, focus = false) {
     selectedIndex = Math.max(0, Math.min(80, index));
     render();
-    if (focus) boardElement.querySelector(`[data-index="${selectedIndex}"]`)?.focus();
+    if (focus) boardElement.querySelector(`[data-index="${selectedIndex}"]`)?.focus({ preventScroll: true });
   }
 
   function removeCandidateFromPeers(index, value) {
@@ -445,7 +455,8 @@
 
   boardElement.addEventListener("click", (event) => {
     const cell = event.target.closest(".sudoku-cell");
-    if (cell) selectCell(Number(cell.dataset.index));
+    // Focus explicitly: Safari does not focus buttons on click, which would break arrow-key navigation.
+    if (cell) selectCell(Number(cell.dataset.index), true);
   });
 
   document.querySelector(".number-pad")?.addEventListener("click", (event) => {
@@ -480,7 +491,9 @@
   newGameButton.addEventListener("click", newGame);
 
   document.addEventListener("keydown", (event) => {
-    if (event.metaKey || event.ctrlKey || event.altKey || event.target.matches("select, a")) return;
+    if (event.metaKey || event.ctrlKey || event.altKey) return;
+    const target = event.target instanceof Element ? event.target : null;
+    if (target?.matches("select, a, summary, input, textarea")) return;
     if (/^[1-9]$/.test(event.key)) {
       event.preventDefault();
       enterNumber(Number(event.key));
@@ -492,9 +505,17 @@
       return;
     }
     const directions = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -9, ArrowDown: 9 };
-    if (directions[event.key]) {
+    if (Object.hasOwn(directions, event.key)) {
+      // Leave page scrolling alone when focus is in the article content below the game.
+      if (target && target !== document.body && !gameRoot.contains(target)) return;
       event.preventDefault();
-      selectCell((selectedIndex < 0 ? 0 : selectedIndex) + directions[event.key], true);
+      const current = selectedIndex < 0 ? 0 : selectedIndex;
+      const delta = directions[event.key];
+      const next = current + delta;
+      const crossesRow = Math.abs(delta) === 1 && Math.floor(current / 9) !== Math.floor(next / 9);
+      if (next >= 0 && next < 81 && !crossesRow) {
+        selectCell(next, true);
+      }
       return;
     }
     if (event.key.toLowerCase() === "n") {
