@@ -18,12 +18,12 @@
 
 ## Product facts
 
-- Content snapshot updated: 2026-11-09. These facts describe the native Apple app unless stated otherwise.
+- Content snapshot updated: 2026-12-11. These facts describe the native Apple app unless stated otherwise.
 - A fresh 9x9 Sudoku, at your own pace. Infinity Sudoku combines generated boards, daily challenges and visual themes in a straightforward number puzzle. Choose Easy, Medium or Hard and fill the grid using row, column and 3x3 box logic.
 - Start today's challenge at your selected difficulty. Completed daily challenges are saved locally with their date, difficulty and completion time. Review your current and best streaks and recent completion history.
 - Completed challenges and streaks are saved on this device. There is no cloud sync, cross-device continuation, or replayable archive of past puzzles.
-- Intelligent Prediction narrows the available number choices for a cell. Free players can use it in 5 games per day; Pro removes that daily limit. Candidate help narrows possible numbers; it is not editable pencil notes or a step-by-step solver.
-- Switch between available themes and a plain board. Some themes require Pro, and remote theme downloads need an internet connection. Core puzzle play and daily puzzle generation work offline; Game Center features require a connection and sign-in. Optional Pro purchases are available.
+- Intelligent Prediction narrows the available number choices for a cell. Free players can use it in 5 games per day; Pro removes that daily limit. Candidate help narrows possible numbers; it is not editable pencil notes or a step-by-step solver. Explain a Move highlights one cell when a single candidate fits.
+- Switch between available themes and a plain board. Some themes require Pro, and remote theme downloads need an internet connection. Core puzzle play and daily puzzle generation work offline; Game Center features require a connection and sign-in. Optional Pro purchases are available. Offline theme previews are available after solving a puzzle.
 - Print the current board on iPhone, iPad, or Mac with a compatible printer. Apple TV does not support printing.
 - Play on Mac, preview themes in a dedicated window and print the current board through the macOS print dialog.
 - Play on Apple TV with the Siri Remote: move between cells and choose numbers with the directional controls. Themes bring the board to the big screen.

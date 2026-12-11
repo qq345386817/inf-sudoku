@@ -3,14 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="免费在线玩全新的 9x9 数独。选择容易、中等或困难难度，使用候选和提示，无需账户即可开始。">
+  <meta name="description" content="免费在线玩全新的 9x9 数独。选择简单、中等或困难难度，使用候选和提示，无需账户即可开始。">
   <meta name="robots" content="index,follow">
   <meta property="og:title" content="在线玩数独 | Infinity Sudoku 9x9">
-  <meta property="og:description" content="免费在线玩全新的 9x9 数独。选择容易、中等或困难难度，使用候选和提示，无需账户即可开始。">
+  <meta property="og:description" content="免费在线玩全新的 9x9 数独。选择简单、中等或困难难度，使用候选和提示，无需账户即可开始。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://inf-sudoku.luopeike.com/zh-Hans/play">
   <meta property="og:image" content="https://inf-sudoku.luopeike.com/favicon/android-chrome-512x512.png">
+  <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="在线玩数独 | Infinity Sudoku 9x9">
+  <meta name="twitter:description" content="免费在线玩全新的 9x9 数独。选择简单、中等或困难难度，使用候选和提示，无需账户即可开始。">
   <meta name="twitter:image" content="https://inf-sudoku.luopeike.com/favicon/android-chrome-512x512.png">
   <link rel="canonical" href="https://inf-sudoku.luopeike.com/zh-Hans/play">
   <link rel="alternate" hreflang="en" href="https://inf-sudoku.luopeike.com/play">
@@ -48,7 +51,7 @@
       "@type": "WebApplication",
       "@id": "https://inf-sudoku.luopeike.com/zh-Hans/play#webapp",
       "name": "Infinity Sudoku 9x9 Online",
-      "description": "免费在线玩全新的 9x9 数独。选择容易、中等或困难难度，使用候选和提示，无需账户即可开始。",
+      "description": "免费在线玩全新的 9x9 数独。选择简单、中等或困难难度，使用候选和提示，无需账户即可开始。",
       "url": "https://inf-sudoku.luopeike.com/zh-Hans/play",
       "applicationCategory": "GameApplication",
       "operatingSystem": "Any",
@@ -114,7 +117,7 @@
   <div class="page game-page">
     <div class="container">
       <header class="topbar">
-        <a class="brand" href="../zh-Hans/" aria-label="Infinity Sudoku home">
+        <a class="brand" href="../zh-Hans/" aria-label="Infinity Sudoku 9x9 — 首页">
           <span class="brand-icon" aria-hidden="true"></span>
           <span>Infinity Sudoku 9x9</span>
         </a>
@@ -123,22 +126,22 @@
       <main id="sudoku-game" class="game-layout game-loading">
         <section class="game-stage" aria-labelledby="play-heading">
           <div class="board-frame">
-            <div id="sudoku-board" class="game-board" role="grid" aria-label="Sudoku puzzle"></div>
+            <div id="sudoku-board" class="game-board" role="grid" aria-label="数独棋盘"></div>
           </div>
         </section>
         <aside class="game-controls">
           <h1 id="play-heading" data-i18n="playTitle">在线玩数独</h1>
           <p class="game-intro" data-i18n="intro">打开即玩，无需账户，也不会保存棋盘记录。</p>
-          <div class="game-status" aria-live="polite">
-            <span><svg class="status-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14h3v6H4Zm6 0V9h3v11h-3Zm6 0V4h3v16h-3Z" fill="currentColor"/></svg><span id="game-level">Medium</span></span>
+          <div class="game-status">
+            <span><svg class="status-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14h3v6H4Zm6 0V9h3v11h-3Zm6 0V4h3v16h-3Z" fill="currentColor"/></svg><span id="game-level" aria-live="polite">中等</span></span>
             <span><svg class="status-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/></svg><span id="game-timer">00:00</span></span>
           </div>
-          <div class="difficulty-control" role="group" aria-label="Difficulty" data-i18n-label="difficulty">
-            <button class="difficulty-button" type="button" data-difficulty="easy" aria-pressed="false" data-i18n="easy">Easy</button>
-            <button class="difficulty-button" type="button" data-difficulty="medium" aria-pressed="true" data-i18n="medium">Medium</button>
-            <button class="difficulty-button" type="button" data-difficulty="hard" aria-pressed="false" data-i18n="hard">Hard</button>
+          <div class="difficulty-control" role="group" aria-label="难度" data-i18n-label="difficulty">
+            <button class="difficulty-button" type="button" data-difficulty="easy" aria-pressed="false" data-i18n="easy">简单</button>
+            <button class="difficulty-button" type="button" data-difficulty="medium" aria-pressed="true" data-i18n="medium">中等</button>
+            <button class="difficulty-button" type="button" data-difficulty="hard" aria-pressed="false" data-i18n="hard">困难</button>
           </div>
-          <div class="number-pad" role="group" aria-label="Number input" data-i18n-label="numberInput">
+          <div class="number-pad" role="group" aria-label="数字输入" data-i18n-label="numberInput">
             <button class="number-button" type="button" data-number="1" aria-label="1">1</button>
             <button class="number-button" type="button" data-number="2" aria-label="2">2</button>
             <button class="number-button" type="button" data-number="3" aria-label="3">3</button>
@@ -149,27 +152,27 @@
             <button class="number-button" type="button" data-number="8" aria-label="8">8</button>
             <button class="number-button" type="button" data-number="9" aria-label="9">9</button>
           </div>
-          <div class="tool-row" role="group" aria-label="Tools">
-            <button class="tool-button" type="button" data-action="undo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 7-5 5 5 5"/><path d="M5 12h8a6 6 0 0 1 6 6"/></svg><span data-i18n="undo">Undo</span></button>
-            <button class="tool-button" type="button" data-action="notes" aria-pressed="false"><span class="mode-dot"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Z"/><path d="m14.8 6.4 3 3"/></svg><span data-i18n="notes">Notes</span></button>
-            <button class="tool-button" type="button" data-action="erase"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 15 8.8-8.8a2 2 0 0 1 2.8 0l2.2 2.2a2 2 0 0 1 0 2.8L9 20H5l-2-2 1-3Z"/><path d="m10 19-5-5"/></svg><span data-i18n="erase">Erase</span></button>
-            <button class="tool-button" type="button" data-action="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M8.5 14.5A7 7 0 1 1 15.5 14.5C14.5 15.3 14 16 14 17h-4c0-1-.5-1.7-1.5-2.5Z"/></svg><span data-i18n="hint">Hint</span></button>
+          <div class="tool-row" role="group" aria-label="工具" data-i18n-label="tools">
+            <button class="tool-button" type="button" data-action="undo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 7-5 5 5 5"/><path d="M5 12h8a6 6 0 0 1 6 6"/></svg><span data-i18n="undo">撤销</span></button>
+            <button class="tool-button" type="button" data-action="notes" aria-pressed="false"><span class="mode-dot"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Z"/><path d="m14.8 6.4 3 3"/></svg><span data-i18n="notes">候选</span></button>
+            <button class="tool-button" type="button" data-action="erase"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 15 8.8-8.8a2 2 0 0 1 2.8 0l2.2 2.2a2 2 0 0 1 0 2.8L9 20H5l-2-2 1-3Z"/><path d="m10 19-5-5"/></svg><span data-i18n="erase">擦除</span></button>
+            <button class="tool-button" type="button" data-action="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M8.5 14.5A7 7 0 1 1 15.5 14.5C14.5 15.3 14 16 14 17h-4c0-1-.5-1.7-1.5-2.5Z"/></svg><span data-i18n="hint">提示</span></button>
           </div>
-          <button class="new-game-button" type="button" data-action="new" data-i18n="newPuzzle">New puzzle</button>
+          <button class="new-game-button" type="button" data-action="new" data-i18n="newPuzzle">新棋盘</button>
           <p id="game-message" class="game-message" role="status" aria-live="polite"></p>
-          <div id="completion-panel" class="completion-panel" role="status" hidden><strong data-i18n="complete">Puzzle complete</strong><p id="completion-text"></p></div>
+          <div id="completion-panel" class="completion-panel" role="status" hidden><strong data-i18n="complete">挑战完成</strong><p id="completion-text"></p></div>
           <div class="native-promo">
             <span class="brand-icon" aria-hidden="true"></span>
-            <div><strong data-i18n="continueApple">Infinity Sudoku 9x9</strong><p data-i18n="appBody">从一盘全新九宫格或今日挑战开始。选择简单、中等或困难，查看每日连续完成记录，并搭配主题和可选的候选数字辅助。</p><a class="button primary store" href="https://apps.apple.com/app/id6673897515" target="_blank" rel="noopener"><span class="store-icon" aria-hidden="true"></span><span data-i18n="download">Download on the App Store</span></a></div>
+            <div><strong data-i18n="continueApple">Infinity Sudoku 9x9</strong><p data-i18n="appBody">从一盘全新九宫格或今日挑战开始。选择简单、中等或困难，查看每日连续完成记录，并搭配主题和可选的候选数字辅助。</p><a class="button primary store" href="https://apps.apple.com/app/id6673897515" target="_blank" rel="noopener"><span class="store-icon" aria-hidden="true"></span><span data-i18n="download">在 App Store 下载</span></a></div>
           </div>
         </aside>
       </main>
       <section class="play-copy" aria-labelledby="play-copy-heading">
         <div class="play-copy-intro"><h2 id="play-copy-heading">免费在线玩 9x9 数独</h2><p>直接在浏览器中开始一道全新生成的经典数独。每道题均采用标准 9x9 宫格并且只有一个解，无需注册、无需下载，也不会保存历史记录。</p></div>
-        <div class="play-guide" aria-labelledby="play-features-heading"><h2 id="play-features-heading">按自己的方式解题</h2><div class="play-feature-grid"><article><h3>三种难度</h3><p>从容易开始，继续挑战中等，或选择给定数字更少的困难模式。</p></article><article><h3>候选与提示</h3><p>在空格中记录候选数字，也可以撤销、擦除，卡住时揭示一个正确数字。</p></article><article><h3>触控与键盘</h3><p>可以点击或触摸格子，也可在桌面设备上使用数字键和方向键快速操作。</p></article></div></div>
+        <div class="play-guide" aria-labelledby="play-features-heading"><h2 id="play-features-heading">按自己的方式解题</h2><div class="play-feature-grid"><article><h3>三种难度</h3><p>从简单开始，继续挑战中等，或选择给定数字更少的困难模式。</p></article><article><h3>候选与提示</h3><p>在空格中记录候选数字，也可以撤销、擦除，卡住时揭示一个正确数字。</p></article><article><h3>触控与键盘</h3><p>可以点击或触摸格子，也可在桌面设备上使用数字键和方向键快速操作。</p></article></div></div>
         <div class="play-faq" aria-labelledby="play-faq-heading"><h2 id="play-faq-heading">在线数独常见问题</h2><details><summary>在线数独免费吗？</summary><p>免费。网页版无需账户，打开即可开始。</p></details><details><summary>棋盘会被保存吗？</summary><p>不会。棋盘只存在于当前页面，刷新或关闭页面后会开始新的会话。</p></details><details><summary>App 版还有哪些功能？</summary><p>免费网页版提供候选笔记、撤销、擦除，以及揭示一个正确数字的提示；无需账户，棋盘仅保留在当前页面。Apple App 另有每日挑战、本机完成记录、主题与可选候选数字辅助；打印适用于 iPhone、iPad 和 Mac。</p></details></div>
       </section>
-      <noscript><section class="section"><p>JavaScript is required to play Sudoku in the browser.</p></section></noscript>
+      <noscript><section class="section"><p>需要在浏览器中启用 JavaScript 才能在线玩数独。</p></section></noscript>
       <footer class="footer"><span>Infinity Sudoku 9x9 - 更安静的数独体验。</span><a href="play">在线玩<span aria-hidden="true">&nbsp;↗</span></a></footer>
     </div>
   </div>

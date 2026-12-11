@@ -10,7 +10,10 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://inf-sudoku.luopeike.com/ja/play">
   <meta property="og:image" content="https://inf-sudoku.luopeike.com/favicon/android-chrome-512x512.png">
+  <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="オンライン数独 | Infinity Sudoku 9x9">
+  <meta name="twitter:description" content="無料の9x9数独をオンラインでプレイ。初級・中級・上級を選び、メモやヒントを使って、アカウントなしですぐに始められます。">
   <meta name="twitter:image" content="https://inf-sudoku.luopeike.com/favicon/android-chrome-512x512.png">
   <link rel="canonical" href="https://inf-sudoku.luopeike.com/ja/play">
   <link rel="alternate" hreflang="en" href="https://inf-sudoku.luopeike.com/play">
@@ -114,7 +117,7 @@
   <div class="page game-page">
     <div class="container">
       <header class="topbar">
-        <a class="brand" href="../ja/" aria-label="Infinity Sudoku home">
+        <a class="brand" href="../ja/" aria-label="Infinity Sudoku 9x9 — ホーム">
           <span class="brand-icon" aria-hidden="true"></span>
           <span>Infinity Sudoku 9x9</span>
         </a>
@@ -123,22 +126,22 @@
       <main id="sudoku-game" class="game-layout game-loading">
         <section class="game-stage" aria-labelledby="play-heading">
           <div class="board-frame">
-            <div id="sudoku-board" class="game-board" role="grid" aria-label="Sudoku puzzle"></div>
+            <div id="sudoku-board" class="game-board" role="grid" aria-label="数独盤"></div>
           </div>
         </section>
         <aside class="game-controls">
           <h1 id="play-heading" data-i18n="playTitle">数独をプレイ</h1>
           <p class="game-intro" data-i18n="intro">アカウント不要。開いてすぐに静かな一局を楽しめます。</p>
-          <div class="game-status" aria-live="polite">
-            <span><svg class="status-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14h3v6H4Zm6 0V9h3v11h-3Zm6 0V4h3v16h-3Z" fill="currentColor"/></svg><span id="game-level">Medium</span></span>
+          <div class="game-status">
+            <span><svg class="status-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14h3v6H4Zm6 0V9h3v11h-3Zm6 0V4h3v16h-3Z" fill="currentColor"/></svg><span id="game-level" aria-live="polite">中級</span></span>
             <span><svg class="status-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/></svg><span id="game-timer">00:00</span></span>
           </div>
-          <div class="difficulty-control" role="group" aria-label="Difficulty" data-i18n-label="difficulty">
-            <button class="difficulty-button" type="button" data-difficulty="easy" aria-pressed="false" data-i18n="easy">Easy</button>
-            <button class="difficulty-button" type="button" data-difficulty="medium" aria-pressed="true" data-i18n="medium">Medium</button>
-            <button class="difficulty-button" type="button" data-difficulty="hard" aria-pressed="false" data-i18n="hard">Hard</button>
+          <div class="difficulty-control" role="group" aria-label="難易度" data-i18n-label="difficulty">
+            <button class="difficulty-button" type="button" data-difficulty="easy" aria-pressed="false" data-i18n="easy">初級</button>
+            <button class="difficulty-button" type="button" data-difficulty="medium" aria-pressed="true" data-i18n="medium">中級</button>
+            <button class="difficulty-button" type="button" data-difficulty="hard" aria-pressed="false" data-i18n="hard">上級</button>
           </div>
-          <div class="number-pad" role="group" aria-label="Number input" data-i18n-label="numberInput">
+          <div class="number-pad" role="group" aria-label="数字入力" data-i18n-label="numberInput">
             <button class="number-button" type="button" data-number="1" aria-label="1">1</button>
             <button class="number-button" type="button" data-number="2" aria-label="2">2</button>
             <button class="number-button" type="button" data-number="3" aria-label="3">3</button>
@@ -149,18 +152,18 @@
             <button class="number-button" type="button" data-number="8" aria-label="8">8</button>
             <button class="number-button" type="button" data-number="9" aria-label="9">9</button>
           </div>
-          <div class="tool-row" role="group" aria-label="Tools">
-            <button class="tool-button" type="button" data-action="undo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 7-5 5 5 5"/><path d="M5 12h8a6 6 0 0 1 6 6"/></svg><span data-i18n="undo">Undo</span></button>
-            <button class="tool-button" type="button" data-action="notes" aria-pressed="false"><span class="mode-dot"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Z"/><path d="m14.8 6.4 3 3"/></svg><span data-i18n="notes">Notes</span></button>
-            <button class="tool-button" type="button" data-action="erase"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 15 8.8-8.8a2 2 0 0 1 2.8 0l2.2 2.2a2 2 0 0 1 0 2.8L9 20H5l-2-2 1-3Z"/><path d="m10 19-5-5"/></svg><span data-i18n="erase">Erase</span></button>
-            <button class="tool-button" type="button" data-action="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M8.5 14.5A7 7 0 1 1 15.5 14.5C14.5 15.3 14 16 14 17h-4c0-1-.5-1.7-1.5-2.5Z"/></svg><span data-i18n="hint">Hint</span></button>
+          <div class="tool-row" role="group" aria-label="ツール" data-i18n-label="tools">
+            <button class="tool-button" type="button" data-action="undo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 7-5 5 5 5"/><path d="M5 12h8a6 6 0 0 1 6 6"/></svg><span data-i18n="undo">元に戻す</span></button>
+            <button class="tool-button" type="button" data-action="notes" aria-pressed="false"><span class="mode-dot"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 4.2-1 10.7-10.7a2.1 2.1 0 0 0-3-3L5.2 16 4 20Z"/><path d="m14.8 6.4 3 3"/></svg><span data-i18n="notes">メモ</span></button>
+            <button class="tool-button" type="button" data-action="erase"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 15 8.8-8.8a2 2 0 0 1 2.8 0l2.2 2.2a2 2 0 0 1 0 2.8L9 20H5l-2-2 1-3Z"/><path d="m10 19-5-5"/></svg><span data-i18n="erase">消去</span></button>
+            <button class="tool-button" type="button" data-action="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M8.5 14.5A7 7 0 1 1 15.5 14.5C14.5 15.3 14 16 14 17h-4c0-1-.5-1.7-1.5-2.5Z"/></svg><span data-i18n="hint">ヒント</span></button>
           </div>
-          <button class="new-game-button" type="button" data-action="new" data-i18n="newPuzzle">New puzzle</button>
+          <button class="new-game-button" type="button" data-action="new" data-i18n="newPuzzle">新しい問題</button>
           <p id="game-message" class="game-message" role="status" aria-live="polite"></p>
-          <div id="completion-panel" class="completion-panel" role="status" hidden><strong data-i18n="complete">Puzzle complete</strong><p id="completion-text"></p></div>
+          <div id="completion-panel" class="completion-panel" role="status" hidden><strong data-i18n="complete">完成しました</strong><p id="completion-text"></p></div>
           <div class="native-promo">
             <span class="brand-icon" aria-hidden="true"></span>
-            <div><strong data-i18n="continueApple">Infinity Sudoku 9x9</strong><p data-i18n="appBody">新しい9x9の盤面や今日の数独に挑戦。初級・中級・上級を選び、連続達成記録を確認し、テーマや候補数字のサポートを活用しましょう。</p><a class="button primary store" href="https://apps.apple.com/app/id6673897515" target="_blank" rel="noopener"><span class="store-icon" aria-hidden="true"></span><span data-i18n="download">Download on the App Store</span></a></div>
+            <div><strong data-i18n="continueApple">Infinity Sudoku 9x9</strong><p data-i18n="appBody">新しい9x9の盤面や今日の数独に挑戦。初級・中級・上級を選び、連続達成記録を確認し、テーマや候補数字のサポートを活用しましょう。</p><a class="button primary store" href="https://apps.apple.com/app/id6673897515" target="_blank" rel="noopener"><span class="store-icon" aria-hidden="true"></span><span data-i18n="download">App Storeからダウンロード</span></a></div>
           </div>
         </aside>
       </main>
@@ -169,7 +172,7 @@
         <div class="play-guide" aria-labelledby="play-features-heading"><h2 id="play-features-heading">自分に合った解き方を選ぶ</h2><div class="play-feature-grid"><article><h3>3つの難易度</h3><p>初級から始め、中級へ進み、より少ない数字で挑む上級も選べます。</p></article><article><h3>メモとヒント</h3><p>候補数字を記録し、取り消しや消去を使い、行き詰まったら正しい数字を一つ表示できます。</p></article><article><h3>タッチとキーボード</h3><p>画面でマスを選ぶほか、デスクトップでは数字キーと矢印キーで素早く操作できます。</p></article></div></div>
         <div class="play-faq" aria-labelledby="play-faq-heading"><h2 id="play-faq-heading">オンライン数独について</h2><details><summary>無料で遊べますか？</summary><p>はい。ブラウザ版は無料で、アカウントも必要ありません。</p></details><details><summary>問題は保存されますか？</summary><p>保存されません。盤面は現在のページだけにあり、再読み込みや終了で新しいセッションになります。</p></details><details><summary>アプリ版には何がありますか？</summary><p>無料のブラウザ版にはメモ、取り消し、消去、正しい数字を一つ表示するヒントがあります。アカウントは不要で、盤面は現在のページだけに保持されます。Apple向けアプリでは毎日のチャレンジ、端末内の達成履歴、テーマ、任意の候補数字サポートを利用できます。印刷はiPhone・iPad・Macに対応しています。</p></details></div>
       </section>
-      <noscript><section class="section"><p>JavaScript is required to play Sudoku in the browser.</p></section></noscript>
+      <noscript><section class="section"><p>ブラウザで数独をプレイするには JavaScript を有効にしてください。</p></section></noscript>
       <footer class="footer"><span>Infinity Sudoku 9x9 - 落ち着いて楽しめる数独。</span><a href="play">プレイ<span aria-hidden="true">&nbsp;↗</span></a></footer>
     </div>
   </div>
