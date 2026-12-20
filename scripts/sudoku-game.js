@@ -153,15 +153,49 @@
     return result;
   }
 
-  function groupedOrder() {
-    return shuffle([0, 1, 2]).flatMap((group) => shuffle([0, 1, 2]).map((item) => group * 3 + item));
-  }
-
   function createSolution() {
-    const digits = shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9]);
-    const rows = groupedOrder();
-    const columns = groupedOrder();
-    return rows.flatMap((row) => columns.map((column) => digits[(row * 3 + Math.floor(row / 3) + column) % 9]));
+    while (true) {
+      const board = new Array(81).fill(0);
+      for (const box of [0, 4, 8]) {
+        const digits = shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9]);
+        const startRow = Math.floor(box / 3) * 3;
+        const startCol = (box % 3) * 3;
+        let cursor = 0;
+        for (let dr = 0; dr < 3; dr += 1) {
+          for (let dc = 0; dc < 3; dc += 1) {
+            board[(startRow + dr) * 9 + (startCol + dc)] = digits[cursor];
+            cursor += 1;
+          }
+        }
+      }
+
+      let steps = 0;
+      const fill = () => {
+        steps += 1;
+        if (steps > 2500) return false;
+        let bestIndex = -1;
+        let bestCandidates = null;
+        for (let index = 0; index < 81; index += 1) {
+          if (board[index] !== 0) continue;
+          const candidates = candidatesFor(board, index);
+          if (candidates.length === 0) return false;
+          if (!bestCandidates || candidates.length < bestCandidates.length) {
+            bestIndex = index;
+            bestCandidates = candidates;
+            if (candidates.length === 1) break;
+          }
+        }
+        if (bestIndex === -1) return true;
+        for (const digit of shuffle(bestCandidates)) {
+          board[bestIndex] = digit;
+          if (fill()) return true;
+          board[bestIndex] = 0;
+        }
+        return false;
+      };
+
+      if (fill()) return board;
+    }
   }
 
   function candidatesFor(board, index) {

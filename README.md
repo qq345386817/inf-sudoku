@@ -16,7 +16,7 @@ in this repository. Production HTML and CSS are the implemented design.
 The browser game is free and uses an in-memory board, with notes, undo, erase,
 and a hint that reveals one correct number. It has no account or saved games.
 The Apple app adds daily challenges and local completion history (no cloud sync),
-themes, and optional candidate help (5 games per day for free; unlimited with Pro).
+themes, and optional candidate help (2 games per day for free; unlimited with Pro).
 Printing is available on iPhone, iPad, and Mac, not Apple TV. Core puzzles work
 offline; remote themes and Game Center need a network connection.
 
