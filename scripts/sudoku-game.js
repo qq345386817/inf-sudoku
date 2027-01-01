@@ -9,7 +9,8 @@
       boardLabel: "Sudoku puzzle", ready: "Select a cell, then enter a number.", generating: "Preparing a fresh puzzle…", noUndo: "Nothing to undo yet.",
       chooseCell: "Choose an empty cell first.", noteOn: "Notes are on.", noteOff: "Notes are off.", hintPlaced: "A correct number was revealed.",
       complete: "Puzzle complete", completeBody: "Beautifully solved in {time}.", howTitle: "Sudoku that starts instantly", howBody: "Choose a difficulty and play in your browser. Use Notes for candidates, Hint when you are stuck, or the keyboard for a faster flow. Your board stays only in this page and is not saved.",
-      fixedCell: "fixed", editableCell: "editable", empty: "empty", value: "value", candidates: "notes", row: "row", column: "column"
+      fixedCell: "fixed", editableCell: "editable", empty: "empty", value: "value", candidates: "notes", row: "row", column: "column",
+      shareLink: "Copy link", linkCopied: "Copied!"
     },
     "zh-Hans": {
       playTitle: "在线玩数独", intro: "打开即玩，无需账户，也不会保存棋盘记录。", easy: "简单", medium: "中等", hard: "困难",
@@ -18,7 +19,8 @@
       boardLabel: "数独棋盘", ready: "选择一个格子，然后输入数字。", generating: "正在生成新棋盘…", noUndo: "暂无可撤销的操作。",
       chooseCell: "请先选择一个空格。", noteOn: "候选模式已开启。", noteOff: "候选模式已关闭。", hintPlaced: "已填入一个正确数字。",
       complete: "挑战完成", completeBody: "用时 {time}，漂亮地完成了棋盘。", howTitle: "打开网页，立即开始数独", howBody: "选择难度即可在浏览器中游玩。候选模式可以记录数字，卡住时可以使用提示，也支持键盘操作。棋盘只保留在当前页面，不会保存。",
-      fixedCell: "固定数字", editableCell: "可填写", empty: "空", value: "数字", candidates: "候选", row: "行", column: "列"
+      fixedCell: "固定数字", editableCell: "可填写", empty: "空", value: "数字", candidates: "候选", row: "行", column: "列",
+      shareLink: "复制链接", linkCopied: "已复制"
     },
     "zh-Hant": {
       playTitle: "線上玩數獨", intro: "開啟即玩，無需帳戶，也不會儲存棋盤記錄。", easy: "簡單", medium: "中等", hard: "困難",
@@ -27,7 +29,8 @@
       boardLabel: "數獨棋盤", ready: "選擇一個格子，然後輸入數字。", generating: "正在產生新棋盤…", noUndo: "暫無可復原的操作。",
       chooseCell: "請先選擇一個空格。", noteOn: "候選模式已開啟。", noteOff: "候選模式已關閉。", hintPlaced: "已填入一個正確數字。",
       complete: "挑戰完成", completeBody: "用時 {time}，漂亮地完成了棋盤。", howTitle: "開啟網頁，立即開始數獨", howBody: "選擇難度即可在瀏覽器中遊玩。候選模式可記錄數字，卡住時可使用提示，也支援鍵盤操作。棋盤只保留在目前頁面，不會儲存。",
-      fixedCell: "固定數字", editableCell: "可填寫", empty: "空", value: "數字", candidates: "候選", row: "列", column: "欄"
+      fixedCell: "固定數字", editableCell: "可填寫", empty: "空", value: "數字", candidates: "候選", row: "列", column: "欄",
+      shareLink: "複製連結", linkCopied: "已複製"
     },
     ja: {
       playTitle: "数独をプレイ", intro: "アカウント不要。開いてすぐに静かな一局を楽しめます。", easy: "初級", medium: "中級", hard: "上級",
@@ -36,7 +39,8 @@
       boardLabel: "数独盤", ready: "マスを選んで数字を入力してください。", generating: "新しい問題を準備中…", noUndo: "元に戻せる操作はありません。",
       chooseCell: "先に空いているマスを選んでください。", noteOn: "メモがオンです。", noteOff: "メモがオフです。", hintPlaced: "正しい数字を1つ表示しました。",
       complete: "完成しました", completeBody: "{time}で美しく解けました。", howTitle: "すぐに始められる数独", howBody: "難易度を選んでブラウザですぐにプレイ。メモ、ヒント、キーボード操作に対応しています。盤面はこのページだけに保持され、保存されません。",
-      fixedCell: "固定", editableCell: "入力可能", empty: "空", value: "数字", candidates: "メモ", row: "行", column: "列"
+      fixedCell: "固定", editableCell: "入力可能", empty: "空", value: "数字", candidates: "メモ", row: "行", column: "列",
+      shareLink: "リンクをコピー", linkCopied: "コピー済み"
     },
     ko: {
       playTitle: "스도쿠 플레이", intro: "계정 없이 바로 시작하는 조용한 스도쿠 한 판.", easy: "초급", medium: "중급", hard: "고급",
@@ -45,7 +49,8 @@
       boardLabel: "스도쿠 보드", ready: "칸을 선택하고 숫자를 입력하세요.", generating: "새 퍼즐을 준비하는 중…", noUndo: "취소할 동작이 없습니다.",
       chooseCell: "빈 칸을 먼저 선택하세요.", noteOn: "메모가 켜졌습니다.", noteOff: "메모가 꺼졌습니다.", hintPlaced: "정답 숫자 하나를 표시했습니다.",
       complete: "퍼즐 완성", completeBody: "{time} 만에 멋지게 풀었습니다.", howTitle: "바로 시작하는 스도쿠", howBody: "난이도를 선택해 브라우저에서 플레이하세요. 메모, 힌트, 키보드 입력을 지원합니다. 보드는 현재 페이지에만 유지되며 저장되지 않습니다.",
-      fixedCell: "고정", editableCell: "입력 가능", empty: "비어 있음", value: "숫자", candidates: "메모", row: "행", column: "열"
+      fixedCell: "고정", editableCell: "입력 가능", empty: "비어 있음", value: "숫자", candidates: "메모", row: "행", column: "열",
+      shareLink: "링크 복사", linkCopied: "복사됨"
     },
     de: {
       playTitle: "Sudoku spielen", intro: "Ein neues Rätsel, ein ruhiger Bildschirm und kein Konto nötig.", easy: "Leicht", medium: "Mittel", hard: "Schwer",
@@ -54,7 +59,8 @@
       boardLabel: "Sudoku-Raster", ready: "Wähle ein Feld und gib eine Zahl ein.", generating: "Ein neues Rätsel wird vorbereitet…", noUndo: "Noch nichts zum Rückgängigmachen.",
       chooseCell: "Wähle zuerst ein leeres Feld.", noteOn: "Notizen sind aktiviert.", noteOff: "Notizen sind deaktiviert.", hintPlaced: "Eine richtige Zahl wurde aufgedeckt.",
       complete: "Rätsel gelöst", completeBody: "Wunderschön gelöst in {time}.", howTitle: "Sudoku, das sofort startet", howBody: "Wähle eine Schwierigkeit und spiele im Browser. Nutze Notizen, Hinweise oder die Tastatur. Das Spielfeld bleibt nur auf dieser Seite und wird nicht gespeichert.",
-      fixedCell: "vorgegeben", editableCell: "bearbeitbar", empty: "leer", value: "Wert", candidates: "Notizen", row: "Zeile", column: "Spalte"
+      fixedCell: "vorgegeben", editableCell: "bearbeitbar", empty: "leer", value: "Wert", candidates: "Notizen", row: "Zeile", column: "Spalte",
+      shareLink: "Link kopieren", linkCopied: "Kopiert"
     },
     fr: {
       playTitle: "Jouer au Sudoku", intro: "Une nouvelle grille, un écran paisible et aucun compte requis.", easy: "Facile", medium: "Moyen", hard: "Difficile",
@@ -63,7 +69,8 @@
       boardLabel: "Grille de Sudoku", ready: "Sélectionnez une case, puis saisissez un chiffre.", generating: "Préparation d’une nouvelle grille…", noUndo: "Rien à annuler pour le moment.",
       chooseCell: "Choisissez d’abord une case vide.", noteOn: "Les notes sont activées.", noteOff: "Les notes sont désactivées.", hintPlaced: "Un chiffre correct a été révélé.",
       complete: "Grille terminée", completeBody: "Résolue avec élégance en {time}.", howTitle: "Un Sudoku qui démarre instantanément", howBody: "Choisissez une difficulté et jouez dans votre navigateur. Utilisez les notes, un indice ou le clavier. Votre grille reste uniquement sur cette page et n’est pas enregistrée.",
-      fixedCell: "fixe", editableCell: "modifiable", empty: "vide", value: "valeur", candidates: "notes", row: "ligne", column: "colonne"
+      fixedCell: "fixe", editableCell: "modifiable", empty: "vide", value: "valeur", candidates: "notes", row: "ligne", column: "colonne",
+      shareLink: "Copier le lien", linkCopied: "Copié"
     },
     es: {
       playTitle: "Jugar Sudoku", intro: "Un tablero nuevo, una pantalla tranquila y sin necesidad de cuenta.", easy: "Fácil", medium: "Medio", hard: "Difícil",
@@ -72,7 +79,8 @@
       boardLabel: "Tablero de Sudoku", ready: "Elige una casilla e introduce un número.", generating: "Preparando un tablero nuevo…", noUndo: "Todavía no hay nada que deshacer.",
       chooseCell: "Elige primero una casilla vacía.", noteOn: "Las notas están activadas.", noteOff: "Las notas están desactivadas.", hintPlaced: "Se ha revelado un número correcto.",
       complete: "Tablero completado", completeBody: "Resuelto con elegancia en {time}.", howTitle: "Sudoku listo al instante", howBody: "Elige una dificultad y juega en el navegador. Usa notas, pistas o el teclado. El tablero solo permanece en esta página y no se guarda.",
-      fixedCell: "fija", editableCell: "editable", empty: "vacía", value: "valor", candidates: "notas", row: "fila", column: "columna"
+      fixedCell: "fija", editableCell: "editable", empty: "vacía", value: "valor", candidates: "notas", row: "fila", column: "columna",
+      shareLink: "Copiar enlace", linkCopied: "Copiado"
     },
     it: {
       playTitle: "Gioca a Sudoku", intro: "Un nuovo schema, uno schermo tranquillo e nessun account richiesto.", easy: "Facile", medium: "Medio", hard: "Difficile",
@@ -81,7 +89,8 @@
       boardLabel: "Griglia Sudoku", ready: "Seleziona una casella e inserisci un numero.", generating: "Preparazione di un nuovo schema…", noUndo: "Niente da annullare per ora.",
       chooseCell: "Seleziona prima una casella vuota.", noteOn: "Le note sono attive.", noteOff: "Le note sono disattivate.", hintPlaced: "È stato rivelato un numero corretto.",
       complete: "Schema completato", completeBody: "Risolto magnificamente in {time}.", howTitle: "Sudoku pronto all’istante", howBody: "Scegli una difficoltà e gioca nel browser. Usa note, suggerimenti o la tastiera. Lo schema resta solo in questa pagina e non viene salvato.",
-      fixedCell: "fissa", editableCell: "modificabile", empty: "vuota", value: "valore", candidates: "note", row: "riga", column: "colonna"
+      fixedCell: "fissa", editableCell: "modificabile", empty: "vuota", value: "valore", candidates: "note", row: "riga", column: "colonna",
+      shareLink: "Copia link", linkCopied: "Copiato"
     },
     ru: {
       playTitle: "Играть в судоку", intro: "Новая головоломка, спокойный экран и никакой регистрации.", easy: "Легко", medium: "Средне", hard: "Сложно",
@@ -90,7 +99,8 @@
       boardLabel: "Поле судоку", ready: "Выберите клетку и введите цифру.", generating: "Готовим новую головоломку…", noUndo: "Отменять пока нечего.",
       chooseCell: "Сначала выберите пустую клетку.", noteOn: "Заметки включены.", noteOff: "Заметки выключены.", hintPlaced: "Открыта одна правильная цифра.",
       complete: "Головоломка решена", completeBody: "Прекрасный результат за {time}.", howTitle: "Судоку, которое запускается сразу", howBody: "Выберите сложность и играйте в браузере. Используйте заметки, подсказки или клавиатуру. Поле хранится только на этой странице и не сохраняется.",
-      fixedCell: "заданная", editableCell: "изменяемая", empty: "пусто", value: "значение", candidates: "заметки", row: "строка", column: "столбец"
+      fixedCell: "заданная", editableCell: "изменяемая", empty: "пусто", value: "значение", candidates: "заметки", row: "строка", column: "столбец",
+      shareLink: "Копировать", linkCopied: "Скопировано"
     },
     ar: {
       playTitle: "العب سودوكو", intro: "لغز جديد وشاشة هادئة من دون الحاجة إلى حساب.", easy: "سهل", medium: "متوسط", hard: "صعب",
@@ -99,7 +109,8 @@
       boardLabel: "لوحة سودوكو", ready: "اختر خانة ثم أدخل رقمًا.", generating: "جارٍ إعداد لغز جديد…", noUndo: "لا يوجد ما يمكن التراجع عنه بعد.",
       chooseCell: "اختر خانة فارغة أولًا.", noteOn: "وضع الملاحظات مفعّل.", noteOff: "وضع الملاحظات متوقف.", hintPlaced: "تم إظهار رقم صحيح.",
       complete: "اكتمل اللغز", completeBody: "تم الحل بإتقان خلال {time}.", howTitle: "سودوكو يبدأ فورًا", howBody: "اختر مستوى الصعوبة والعب في المتصفح. استخدم الملاحظات أو التلميح أو لوحة المفاتيح. تبقى اللوحة في هذه الصفحة فقط ولا يتم حفظها.",
-      fixedCell: "ثابتة", editableCell: "قابلة للتحرير", empty: "فارغة", value: "القيمة", candidates: "ملاحظات", row: "الصف", column: "العمود"
+      fixedCell: "ثابتة", editableCell: "قابلة للتحرير", empty: "فارغة", value: "القيمة", candidates: "ملاحظات", row: "الصف", column: "العمود",
+      shareLink: "نسخ الرابط", linkCopied: "تم النسخ"
     }
   };
 
@@ -295,7 +306,12 @@
   }
 
   function updateTimer() {
-    timerElement.textContent = formatTime(elapsedSeconds());
+    const formatted = formatTime(elapsedSeconds());
+    if (window.InfSudokuMotion?.renderNumberFlow) {
+      window.InfSudokuMotion.renderNumberFlow(timerElement, formatted);
+    } else {
+      timerElement.textContent = formatted;
+    }
   }
 
   function startTimer() {
@@ -374,9 +390,40 @@
     notesButton.setAttribute("aria-pressed", notesMode ? "true" : "false");
     document.querySelectorAll(".number-button").forEach((button) => {
       const number = Number(button.dataset.number);
+      const placed = values.filter((value, index) => value === number && solution[index] === number).length;
+      const remaining = Math.max(0, 9 - placed);
       button.classList.toggle("is-active", selectedValue === number);
-      button.disabled = values.filter((value, index) => value === number && solution[index] === number).length >= 9;
+      button.disabled = remaining === 0;
+      let badge = button.querySelector(".num-remaining");
+      if (!badge) {
+        const digitText = button.textContent.trim();
+        button.textContent = "";
+        const mainDigit = document.createElement("span");
+        mainDigit.textContent = digitText;
+        badge = document.createElement("span");
+        badge.className = "num-remaining";
+        badge.setAttribute("aria-hidden", "true");
+        button.append(mainDigit, badge);
+      }
+      if (window.InfSudokuMotion?.renderNumberFlow) {
+        window.InfSudokuMotion.renderNumberFlow(badge, String(remaining));
+      } else {
+        badge.textContent = String(remaining);
+      }
     });
+
+    const correctCount = values.filter((value, index) => value !== 0 && value === solution[index]).length;
+    const pct = Math.round((correctCount / 81) * 100);
+    const fillEl = document.querySelector("#board-progress-fill");
+    const pctEl = document.querySelector("#board-progress-pct");
+    if (fillEl) fillEl.style.width = `${pct}%`;
+    if (pctEl) {
+      if (window.InfSudokuMotion?.renderNumberFlow) {
+        window.InfSudokuMotion.renderNumberFlow(pctEl, `${pct}%`);
+      } else {
+        pctEl.textContent = `${pct}%`;
+      }
+    }
   }
 
   function selectCell(index, focus = false) {
@@ -560,5 +607,48 @@
 
   translateInterface();
   boardElement.setAttribute("aria-label", t.boardLabel);
+
+  const shareButton = document.querySelector("#share-board-button");
+  if (shareButton) {
+    const shareLabel = shareButton.querySelector("[data-share-label]");
+    const copyIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+    const checkIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+    shareButton.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+      } catch {
+        // Fallback for non-HTTPS local preview
+      }
+      shareButton.dataset.morph = "done";
+      const iconHost = shareButton.querySelector("[data-share-icon]");
+      if (iconHost) iconHost.innerHTML = checkIcon;
+      if (shareLabel) shareLabel.textContent = t.linkCopied || "Copied!";
+      window.setTimeout(() => {
+        delete shareButton.dataset.morph;
+        if (iconHost) iconHost.innerHTML = copyIcon;
+        if (shareLabel) shareLabel.textContent = t.shareLink || "Copy link";
+      }, 1800);
+    });
+  }
+
+  if (window.InfSudokuMotion?.attachDigitDrag) {
+    const isPeer = (a, b) =>
+      Math.floor(a / 9) === Math.floor(b / 9) ||
+      a % 9 === b % 9 ||
+      (Math.floor(a / 27) === Math.floor(b / 27) && Math.floor((a % 9) / 3) === Math.floor((b % 9) / 3));
+    window.InfSudokuMotion.attachDigitDrag({
+      pad: document.querySelector(".number-pad"),
+      buttonSelector: ".number-button",
+      board: boardElement,
+      cellSelector: ".sudoku-cell",
+      isEditable: (idx) => !finished && puzzle[idx] === 0,
+      getPeers: isPeer,
+      onDrop: (idx, num) => {
+        selectedIndex = idx;
+        enterNumber(num);
+      }
+    });
+  }
+
   newGame();
 })();

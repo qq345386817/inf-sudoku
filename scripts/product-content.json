@@ -23,7 +23,8 @@
       "platforms": {
         "ios": "Play with touch controls on iPhone and iPad. Print the current board through the system print interface to continue on paper with a compatible printer.",
         "mac": "Play on Mac, preview themes in a dedicated window and print the current board through the macOS print dialog.",
-        "tv": "Play on Apple TV with the Siri Remote: move between cells and choose numbers with the directional controls. Themes bring the board to the big screen."
+        "tv": "Play on Apple TV with the Siri Remote: move between cells and choose numbers with the directional controls. Themes bring the board to the big screen.",
+        "android": "Play natively on Android with the same unique-solution 9x9 engine, cell popover and docked keypad, 21 Eastern art themes, daily challenges, and system printing. Install directly via the official APK."
       },
       "faqTitle": "App features and common questions",
       "platformTitle": "Choose your Apple screen",
@@ -61,7 +62,8 @@
       "platforms": {
         "ios": "在 iPhone 和 iPad 上触控游玩。通过系统打印界面打印当前棋盘，搭配兼容打印机继续纸上解题。",
         "mac": "在 Mac 上游玩，在独立窗口中预览主题，并通过 macOS 打印对话框打印当前棋盘。",
-        "tv": "在 Apple TV 上使用 Siri Remote 的方向控制选择格子与数字，搭配主题在大屏幕上解数独。"
+        "tv": "在 Apple TV 上使用 Siri Remote 的方向控制选择格子与数字，搭配主题在大屏幕上解数独。",
+        "android": "在 Android 上畅玩原生 1.4.0 版本：同样具备唯一解 9×9 引擎、默认格子浮层与底部键盘、21 款东方美学主题、每日挑战与系统打印，支持官网直装 APK。"
       },
       "faqTitle": "App 功能与常见问题",
       "platformTitle": "选择你的 Apple 设备",
@@ -99,7 +101,8 @@
       "platforms": {
         "ios": "在 iPhone 與 iPad 上觸控遊玩。透過系統列印介面列印目前棋盤，搭配相容印表機繼續紙上解題。",
         "mac": "在 Mac 上遊玩，在獨立視窗中預覽主題，並透過 macOS 列印對話框列印目前棋盤。",
-        "tv": "在 Apple TV 上使用 Siri Remote 的方向控制選擇格子與數字，搭配主題在大螢幕上解數獨。"
+        "tv": "在 Apple TV 上使用 Siri Remote 的方向控制選擇格子與數字，搭配主題在大螢幕上解數獨。",
+        "android": "在 Android 上暢玩原生 1.4.0 版本：同樣具備唯一解 9×9 引擎、格子浮層與底部鍵盤、21 款東方美學主題、每日挑戰與系統列印，支援官網直裝 APK。"
       },
       "faqTitle": "App 功能與常見問題",
       "platformTitle": "選擇你的 Apple 裝置",
@@ -137,7 +140,8 @@
       "platforms": {
         "ios": "iPhoneとiPadでタッチ操作。対応プリンタがあれば、システムの印刷画面から現在の盤面を印刷して紙でも遊べます。",
         "mac": "Macでは専用ウインドウでテーマをプレビューでき、macOSの印刷ダイアログから現在の盤面を印刷できます。",
-        "tv": "Apple TVではSiri Remoteの方向操作でマスと数字を選択。テーマとともに大画面で数独を楽しめます。"
+        "tv": "Apple TVではSiri Remoteの方向操作でマスと数字を選択。テーマとともに大画面で数独を楽しめます。",
+        "android": "Android版でも同じ一意解9×9エンジン、セルポップアップ＆下部キーパッド、21種の和・東洋アートテーマ、デイリーチャレンジ、印刷に対応。公式APKで直接インストールできます。"
       },
       "faqTitle": "アプリの機能とよくある質問",
       "platformTitle": "Appleデバイスに合わせて",
@@ -175,7 +179,8 @@
       "platforms": {
         "ios": "iPhone과 iPad에서 터치로 플레이하세요. 호환 프린터가 있으면 시스템 인쇄 화면에서 현재 보드를 인쇄해 종이로 풀 수 있습니다.",
         "mac": "Mac에서 별도 윈도우로 테마를 미리 보고 macOS 인쇄 대화상자에서 현재 보드를 인쇄할 수 있습니다.",
-        "tv": "Apple TV에서 Siri Remote 방향 조작으로 칸과 숫자를 선택하세요. 큰 화면에서 테마와 함께 스도쿠를 즐길 수 있습니다."
+        "tv": "Apple TV에서 Siri Remote 방향 조작으로 칸과 숫자를 선택하세요. 큰 화면에서 테마와 함께 스도쿠를 즐길 수 있습니다.",
+        "android": "Android에서도 동일한 유일해 9×9 엔진, 셀 팝오버 및 하단 키패드, 21가지 동양 아트 테마, 데일리 챌린지, 인쇄 기능을 공식 APK로 바로 설치해 즐길 수 있습니다."
       },
       "faqTitle": "앱 기능과 자주 묻는 질문",
       "platformTitle": "Apple 기기에 맞춰 즐기기",
@@ -213,7 +218,8 @@
       "platforms": {
         "ios": "Spiele per Touch auf iPhone und iPad. Drucke das aktuelle Feld über den Systemdialog mit einem kompatiblen Drucker für das Spiel auf Papier aus.",
         "mac": "Spiele auf dem Mac, betrachte Themen in einem eigenen Vorschaufenster und drucke das aktuelle Feld über den macOS-Druckdialog.",
-        "tv": "Wähle auf Apple TV Felder und Zahlen mit der Richtungssteuerung der Siri Remote. Themen begleiten dein Sudoku auf dem großen Bildschirm."
+        "tv": "Wähle auf Apple TV Felder und Zahlen mit der Richtungssteuerung der Siri Remote. Themen begleiten dein Sudoku auf dem großen Bildschirm.",
+        "android": "Spiele nativ auf Android mit derselben 9×9-Engine mit eindeutiger Lösung, Zell-Popover und Tastenfeld, 21 Themen, täglichen Herausforderungen und Druckfunktion – direkt als offizielle APK."
       },
       "faqTitle": "App-Funktionen und häufige Fragen",
       "platformTitle": "Für deinen Apple-Bildschirm",
@@ -251,7 +257,8 @@
       "platforms": {
         "ios": "Jouez au toucher sur iPhone et iPad. Avec une imprimante compatible, imprimez la grille actuelle par l’interface système pour jouer sur papier.",
         "mac": "Sur Mac, prévisualisez les thèmes dans une fenêtre dédiée et imprimez la grille actuelle depuis la boîte de dialogue macOS.",
-        "tv": "Sur Apple TV, sélectionnez les cases et chiffres avec les commandes directionnelles de la Siri Remote, et profitez des thèmes sur grand écran."
+        "tv": "Sur Apple TV, sélectionnez les cases et chiffres avec les commandes directionnelles de la Siri Remote, et profitez des thèmes sur grand écran.",
+        "android": "Jouez nativement sur Android avec le même moteur 9×9 à solution unique, le sélecteur flottant, 21 thèmes artistiques, les défis quotidiens et l’impression — installation directe via l’APK officiel."
       },
       "faqTitle": "Fonctions de l’app et questions fréquentes",
       "platformTitle": "Choisissez votre écran Apple",
@@ -289,7 +296,8 @@
       "platforms": {
         "ios": "Juega con controles táctiles en iPhone y iPad. Con una impresora compatible, imprime el tablero actual desde la interfaz del sistema para jugar en papel.",
         "mac": "En Mac, previsualiza temas en una ventana dedicada e imprime el tablero actual desde el cuadro de impresión de macOS.",
-        "tv": "En Apple TV, selecciona casillas y números con los controles de dirección del Siri Remote y disfruta de los temas en la pantalla grande."
+        "tv": "En Apple TV, selecciona casillas y números con los controles de dirección del Siri Remote y disfruta de los temas en la pantalla grande.",
+        "android": "Juega de forma nativa en Android con el mismo motor 9×9 de solución única, selector flotante y teclado inferior, 21 temas artísticos, desafíos diarios e impresión mediante el APK oficial."
       },
       "faqTitle": "Funciones de la app y preguntas frecuentes",
       "platformTitle": "Elige tu pantalla Apple",
@@ -327,7 +335,8 @@
       "platforms": {
         "ios": "Gioca con il tocco su iPhone e iPad. Con una stampante compatibile, stampa la griglia attuale dall’interfaccia di sistema per giocare su carta.",
         "mac": "Su Mac, visualizza i temi in una finestra di anteprima dedicata e stampa la griglia attuale dalla finestra di stampa di macOS.",
-        "tv": "Su Apple TV, scegli caselle e numeri con i controlli direzionali di Siri Remote e gioca con i temi sul grande schermo."
+        "tv": "Su Apple TV, scegli caselle e numeri con i controlli direzionali di Siri Remote e gioca con i temi sul grande schermo.",
+        "android": "Gioca nativamente su Android con lo stesso motore 9×9 a soluzione unica, selettore flottante e tastierino, 21 temi artistici, sfide giornaliere e stampa tramite APK ufficiale."
       },
       "faqTitle": "Funzioni dell’app e domande frequenti",
       "platformTitle": "Scegli il tuo schermo Apple",
@@ -365,7 +374,8 @@
       "platforms": {
         "ios": "Играйте касаниями на iPhone и iPad. С совместимым принтером можно распечатать текущее поле через системное окно печати и решать на бумаге.",
         "mac": "На Mac просматривайте темы в отдельном окне и печатайте текущее поле через диалог macOS.",
-        "tv": "На Apple TV выбирайте клетки и числа кнопками направления Siri Remote и играйте с темами на большом экране."
+        "tv": "На Apple TV выбирайте клетки и числа кнопками направления Siri Remote и играйте с темами на большом экране.",
+        "android": "Играйте на Android с тем же движком судоку 9×9 с единственным решением, всплывающим выбором цифр, 21 темой, ежедневными задачами и печатью — прямая установка официального APK."
       },
       "faqTitle": "Возможности приложения и частые вопросы",
       "platformTitle": "Выберите устройство Apple",
@@ -403,7 +413,8 @@
       "platforms": {
         "ios": "العب باللمس على iPhone وiPad. مع طابعة متوافقة، اطبع الشبكة الحالية من واجهة النظام لمتابعة الحل على الورق.",
         "mac": "على Mac، عاين السمات في نافذة مخصصة واطبع الشبكة الحالية من مربع حوار الطباعة في macOS.",
-        "tv": "على Apple TV، اختر الخانات والأرقام باستخدام أزرار الاتجاه في Siri Remote واستمتع بالسمات على الشاشة الكبيرة."
+        "tv": "على Apple TV، اختر الخانات والأرقام باستخدام أزرار الاتجاه في Siri Remote واستمتع بالسمات على الشاشة الكبيرة.",
+        "android": "العب على Android بنفس محرك 9×9 ذي الحل الوحيد، وقائمة الخانة ولوحة الأرقام، و21 سمة فنية، والتحديات اليومية والطباعة عبر ملف APK الرسمي مباشرة."
       },
       "faqTitle": "ميزات التطبيق والأسئلة الشائعة",
       "platformTitle": "اختر جهاز Apple المناسب",
@@ -422,4 +433,3 @@
     }
   }
 }
-

@@ -11,6 +11,7 @@ const themes = [
 ];
 const devices = [
   ['ios', 'iPhone · iPad', [['ios-light', 'iPhone', 414, 900], ['ipad-dark', 'iPad', 626, 900]]],
+  ['android', 'Android', [['android-main', 'Android', 414, 920]]],
   ['mac', 'Mac', [['mac-main', 'Mac', 1100, 688]]],
   ['tv', 'Apple TV', [['tvos-main', 'Apple TV', 1100, 618]]]
 ];
@@ -45,9 +46,9 @@ function tabs(id, label, entries) {
   ).join('')}</div>`;
 }
 
-export function renderHome({copy, ui, heading, caption, guideHeading, guides, mainId, prefix, store, code}) {
+export function renderHome({copy, ui, heading, caption, guideHeading, guides, mainId, prefix, store, android, code}) {
   const play = `<a class="button web-play" href="play">${e(ui.play)}${arrow}</a>`;
-  const actions = `<div class="lp-actions">${play}${store}</div>`;
+  const actions = `<div class="lp-actions">${play}${store}${android}</div>`;
   const eyebrow = value => `<p class="lp-eyebrow">${e(value)}</p>`;
   const info = (title, body) => `<div class="lp-feature-copy"><h2>${e(title)}</h2><p>${e(body)}</p></div>`;
   const weekdays = new Intl.DateTimeFormat(code, {weekday: 'narrow', timeZone: 'UTC'});
@@ -61,11 +62,12 @@ export function renderHome({copy, ui, heading, caption, guideHeading, guides, ma
       <h1><span>${e(heading[0])}</span><span>${e(heading[1])}</span></h1>
       <p class="lp-lead">${e(ui.tagline)}</p>
       ${actions}
-      <p class="lp-platforms"><span aria-hidden="true"></span>iPhone · iPad · Mac · Apple TV</p>
+      <p class="lp-platforms"><span aria-hidden="true"></span>iPhone · iPad · Mac · Apple TV · Android</p>
     </section>
     <section class="lp-demo-track" aria-labelledby="demo-title">
       <div class="lp-demo" id="home-demo" data-demo>
         <div class="lp-demo-head"><h2 id="demo-title">${e(ui.board)}</h2><button type="button" class="lp-quiet" data-reset disabled>${e(ui.reset)}</button></div>
+        <div class="lp-progress-wrap" aria-hidden="true"><div class="lp-progress-track"><div class="lp-progress-fill" data-demo-progress-fill></div></div><span class="lp-progress-pct" data-demo-progress-pct>56%</span></div>
         ${grid(ui, true)}
         <div class="lp-keypad" dir="ltr">${Array.from({length: 9}, (_, i) => `<button type="button" data-number="${i + 1}" disabled>${i + 1}</button>`).join('')}</div>
         <div class="lp-demo-tools"><button type="button" class="lp-switch" data-candidates aria-pressed="false" disabled><span aria-hidden="true"></span>${e(ui.candidates)}</button><a href="play">${e(ui.play)}${linkArrow}</a></div>
@@ -113,7 +115,7 @@ export function renderHome({copy, ui, heading, caption, guideHeading, guides, ma
   </div>
 
   <section class="lp-band lp-showcase" aria-labelledby="showcase-title">
-    <div class="lp-band-head" data-reveal>${eyebrow('iPhone · iPad · Mac · Apple TV')}<h2 id="showcase-title">${e(copy.platformTitle)}</h2></div>
+    <div class="lp-band-head" data-reveal>${eyebrow('iPhone · iPad · Mac · Apple TV · Android')}<h2 id="showcase-title">${e(copy.platformTitle)}</h2></div>
     ${tabs('device', copy.platformTitle, devices.map(([key, title]) => [key, title]))}
     <div class="lp-device-stage">
       ${devices.map(([key, title, shots], i) => `<div class="lp-device-panel" id="device-panel-${key}" role="tabpanel" aria-labelledby="device-tab-${key}" tabindex="0"${i ? ' hidden' : ''}>
@@ -153,4 +155,8 @@ export function renderHome({copy, ui, heading, caption, guideHeading, guides, ma
 
 export function storeLink(label) {
   return `<a class="button secondary store" href="https://apps.apple.com/app/id${productContent.appId}" target="_blank" rel="noopener"><span class="store-icon" aria-hidden="true"></span>${label}</a>`;
+}
+
+export function androidLink(label) {
+  return `<a class="button secondary android-dl" href="https://infsudoku-api.luopeike.com/downloads/android/InfinitySudoku-latest.apk" data-apk-download><svg class="android-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67c-.19-.28-.54-.37-.83-.22-.3.16-.42.54-.26.85L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg><span>${e(label)}</span><small class="android-badge">APK</small></a>`;
 }

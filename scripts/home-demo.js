@@ -56,6 +56,15 @@
         cell.setAttribute('aria-label', label);
       });
       candidatesToggle.setAttribute('aria-pressed', String(candidatesOn));
+      const filled = board.filter(Boolean).length;
+      const pct = Math.round((filled / 81) * 100);
+      const fillEl = host.querySelector('[data-demo-progress-fill]');
+      const pctEl = host.querySelector('[data-demo-progress-pct]');
+      if (fillEl) fillEl.style.width = `${pct}%`;
+      if (pctEl) {
+        if (window.InfSudokuMotion?.renderNumberFlow) window.InfSudokuMotion.renderNumberFlow(pctEl, `${pct}%`);
+        else pctEl.textContent = `${pct}%`;
+      }
     }
 
     function feedback(key) {
@@ -153,6 +162,20 @@
       render();
     });
     host.querySelectorAll('button:disabled').forEach(button => { button.disabled = false; });
+    if (window.InfSudokuMotion?.attachDigitDrag) {
+      window.InfSudokuMotion.attachDigitDrag({
+        pad: host.querySelector('.lp-keypad'),
+        buttonSelector: '[data-number]',
+        board: grid,
+        cellSelector: '.lp-cell',
+        isEditable: (idx) => !puzzle[idx],
+        getPeers: peers,
+        onDrop: (idx, num) => {
+          select(idx);
+          enter(num);
+        }
+      });
+    }
     render();
 
     return {showStep, isManual: () => manual};

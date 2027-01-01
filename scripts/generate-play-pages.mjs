@@ -375,6 +375,7 @@ ${JSON.stringify(structuredData, null, 2)}
       <main id="sudoku-game" class="game-layout game-loading">
         <section class="game-stage" aria-labelledby="play-heading">
           <div class="board-frame">
+            <div class="lp-progress-wrap" aria-hidden="true"><div class="lp-progress-track"><div id="board-progress-fill" class="lp-progress-fill"></div></div><span id="board-progress-pct" class="lp-progress-pct">0%</span></div>
             <div id="sudoku-board" class="game-board" role="grid" aria-label="${escapeHTML(labels.boardLabel)}"></div>
           </div>
         </section>
@@ -384,6 +385,7 @@ ${JSON.stringify(structuredData, null, 2)}
           <div class="game-status">
             <span><svg class="status-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14h3v6H4Zm6 0V9h3v11h-3Zm6 0V4h3v16h-3Z" fill="currentColor"/></svg><span id="game-level" aria-live="polite">${escapeHTML(labels.medium)}</span></span>
             <span><svg class="status-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/></svg><span id="game-timer">00:00</span></span>
+            <button id="share-board-button" class="share-link-button" type="button"><span data-share-icon><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></span><span data-share-label data-i18n="shareLink">Copy link</span></button>
           </div>
           <div class="difficulty-control" role="group" aria-label="${escapeHTML(labels.difficulty)}" data-i18n-label="difficulty">
             <button class="difficulty-button" type="button" data-difficulty="easy" aria-pressed="false" data-i18n="easy">${escapeHTML(labels.easy)}</button>
@@ -404,7 +406,7 @@ ${JSON.stringify(structuredData, null, 2)}
           <div id="completion-panel" class="completion-panel" role="status" hidden><strong data-i18n="complete">${escapeHTML(labels.complete)}</strong><p id="completion-text"></p></div>
           <div class="native-promo">
             <img src="${prefix}favicon/apple-touch-icon.png" alt="">
-            <div><strong data-i18n="continueApple">${escapeHTML(product.name)}</strong><p data-i18n="appBody">${escapeHTML(product.promo)}</p><a class="button primary store" href="${appStoreURL}" target="_blank" rel="noopener"><img class="store-icon" src="${prefix}images/app-store-icon.svg" alt=""><span data-i18n="download">${escapeHTML(labels.download)}</span></a></div>
+            <div><strong data-i18n="continueApple">${escapeHTML(product.name)}</strong><p data-i18n="appBody">${escapeHTML(product.promo)}</p><div class="lp-actions"><a class="button primary store" href="${appStoreURL}" target="_blank" rel="noopener"><img class="store-icon" src="${prefix}images/app-store-icon.svg" alt=""><span data-i18n="download">${escapeHTML(labels.download)}</span></a><a class="button secondary android-dl" href="https://infsudoku-api.luopeike.com/downloads/android/InfinitySudoku-latest.apk" data-apk-download><svg class="android-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67c-.19-.28-.54-.37-.83-.22-.3.16-.42.54-.26.85L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg><span>Android APK</span></a></div></div>
           </div>
         </aside>
       </main>
@@ -417,6 +419,7 @@ ${JSON.stringify(structuredData, null, 2)}
       <footer class="footer">${locale.footer}</footer>
     </div>
   </div>
+  <script src="${prefix}scripts/motion-ui.js" defer></script>
   <script src="${prefix}scripts/product-copy.js" defer></script>
   <script src="${prefix}scripts/sudoku-game.js" defer></script>
 </body>

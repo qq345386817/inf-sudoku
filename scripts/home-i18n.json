@@ -46,7 +46,8 @@
       "Bioluminescent Abyss",
       "Blue-Green Landscape"
     ],
-    "browserBody": "Play generated puzzles with notes, undo, erase, and a hint that reveals a correct digit. The board is kept only on the current page."
+    "browserBody": "Play generated puzzles with notes, undo, erase, and a hint that reveals a correct digit. The board is kept only on the current page.",
+    "androidDownload": "Android APK"
   },
   "zh-Hans": {
     "kicker": "无限 9×9 数独",
@@ -95,7 +96,8 @@
       "生物光深渊",
       "青绿山水"
     ],
-    "browserBody": "随机开局，支持笔记、撤销、擦除和揭示正确数字的提示。棋盘仅保留在当前页面。"
+    "browserBody": "随机开局，支持笔记、撤销、擦除和揭示正确数字的提示。棋盘仅保留在当前页面。",
+    "androidDownload": "下载 Android 版"
   },
   "zh-Hant": {
     "kicker": "無限 9×9 數獨",
@@ -144,7 +146,8 @@
       "生物光深淵",
       "青綠山水"
     ],
-    "browserBody": "隨機開局，支援筆記、復原、擦除和揭示正確數字的提示。棋盤僅保留於目前頁面。"
+    "browserBody": "隨機開局，支援筆記、復原、擦除和揭示正確數字的提示。棋盤僅保留於目前頁面。",
+    "androidDownload": "下載 Android 版"
   },
   "ja": {
     "kicker": "無限に遊べる 9×9 数独",
@@ -193,7 +196,8 @@
       "発光する深海",
       "青緑山水"
     ],
-    "browserBody": "自動生成される問題で、メモ、元に戻す、消去、正解を1マス表示するヒントが使えます。盤面は現在のページ内でのみ保持されます。"
+    "browserBody": "自動生成される問題で、メモ、元に戻す、消去、正解を1マス表示するヒントが使えます。盤面は現在のページ内でのみ保持されます。",
+    "androidDownload": "Android版 (APK)"
   },
   "ko": {
     "kicker": "끝없이 즐기는 9×9 스도쿠",
@@ -242,7 +246,8 @@
       "생물발광 심연",
       "청록 산수"
     ],
-    "browserBody": "새로 만든 퍼즐에서 메모, 실행 취소, 지우기, 정답 숫자 하나를 보여 주는 힌트를 사용할 수 있습니다. 보드는 현재 페이지에만 유지됩니다."
+    "browserBody": "새로 만든 퍼즐에서 메모, 실행 취소, 지우기, 정답 숫자 하나를 보여 주는 힌트를 사용할 수 있습니다. 보드는 현재 페이지에만 유지됩니다.",
+    "androidDownload": "Android 다운로드"
   },
   "de": {
     "kicker": "Unendlich viele 9×9-Sudokus",
@@ -291,7 +296,8 @@
       "Biolumineszente Tiefe",
       "Blaugrüne Landschaft"
     ],
-    "browserBody": "Spiele generierte Rätsel mit Notizen, Rückgängig, Löschen und einem Hinweis, der eine richtige Zahl zeigt. Das Brett bleibt nur auf der aktuellen Seite."
+    "browserBody": "Spiele generierte Rätsel mit Notizen, Rückgängig, Löschen und einem Hinweis, der eine richtige Zahl zeigt. Das Brett bleibt nur auf der aktuellen Seite.",
+    "androidDownload": "Android-APK"
   },
   "fr": {
     "kicker": "Des sudokus 9×9 à l’infini",
@@ -340,7 +346,8 @@
       "Abysses bioluminescents",
       "Paysage bleu-vert"
     ],
-    "browserBody": "Jouez sur des grilles générées avec notes, annulation, effacement et un indice qui révèle un chiffre correct. La grille est conservée sur la page en cours."
+    "browserBody": "Jouez sur des grilles générées avec notes, annulation, effacement et un indice qui révèle un chiffre correct. La grille est conservée sur la page en cours.",
+    "androidDownload": "Android (APK)"
   },
   "es": {
     "kicker": "Sudoku 9×9 sin fin",
@@ -389,7 +396,8 @@
       "Abismo bioluminiscente",
       "Paisaje azul verdoso"
     ],
-    "browserBody": "Juega en tableros generados con notas, deshacer, borrar y una pista que revela un número correcto. El tablero se conserva solo en la página actual."
+    "browserBody": "Juega en tableros generados con notas, deshacer, borrar y una pista que revela un número correcto. El tablero se conserva solo en la página actual.",
+    "androidDownload": "Android (APK)"
   },
   "it": {
     "kicker": "Sudoku 9×9 senza fine",
@@ -438,7 +446,8 @@
       "Abisso bioluminescente",
       "Paesaggio azzurro-verde"
     ],
-    "browserBody": "Gioca con griglie generate, note, annullamento, cancellazione e un suggerimento che rivela un numero corretto. La griglia resta solo nella pagina corrente."
+    "browserBody": "Gioca con griglie generate, note, annullamento, cancellazione e un suggerimento che rivela un numero corretto. La griglia resta solo nella pagina corrente.",
+    "androidDownload": "Android (APK)"
   },
   "ru": {
     "kicker": "Бесконечные судоку 9×9",
@@ -487,7 +496,8 @@
       "Биолюминесцентная бездна",
       "Сине-зелёный пейзаж"
     ],
-    "browserBody": "Решайте сгенерированные судоку с заметками, отменой, стиранием и подсказкой одной верной цифры. Поле хранится только на открытой странице."
+    "browserBody": "Решайте сгенерированные судоку с заметками, отменой, стиранием и подсказкой одной верной цифры. Поле хранится только на открытой странице.",
+    "androidDownload": "Скачать APK"
   },
   "ar": {
     "kicker": "ألغاز سودوكو 9×9 بلا نهاية",
@@ -536,6 +546,7 @@
       "الهاوية المتوهجة حيويًا",
       "منظر أزرق وأخضر"
     ],
-    "browserBody": "العب ألغازًا مولّدة مع الملاحظات والتراجع والمسح وتلميح يكشف رقمًا صحيحًا. تبقى اللوحة في الصفحة الحالية فقط."
+    "browserBody": "العب ألغازًا مولّدة مع الملاحظات والتراجع والمسح وتلميح يكشف رقمًا صحيحًا. تبقى اللوحة في الصفحة الحالية فقط.",
+    "androidDownload": "تنزيل لـ Android"
   }
 }

@@ -1,0 +1,539 @@
+/* Precision easing & cross-library motion layer (Liquid Glass, Motion FLIP, NumberFlow, dnd-kit, Animate UI, React Bits, Magic UI, Bézier Easing). */
+:root,
+.game-body {
+  --ease-crisp-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-liquid: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-rebound: cubic-bezier(0.34, 1.42, 0.64, 1);
+  --ease-calm-inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --glass-rim: rgba(255, 255, 255, 0.58);
+  --glass-rim-dim: rgba(255, 255, 255, 0.14);
+  --glass-sheen: rgba(255, 255, 255, 0.32);
+  --shimmer-tint: rgba(255, 255, 255, 0.28);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root,
+  .game-body {
+    --glass-rim: rgba(186, 232, 246, 0.34);
+    --glass-rim-dim: rgba(154, 220, 240, 0.10);
+    --glass-sheen: rgba(154, 220, 240, 0.16);
+    --shimmer-tint: rgba(154, 220, 240, 0.22);
+  }
+}
+
+/* 1. Liquid Glass: specular rim + pointer-reactive lens sheen */
+.lp-liquid-glass {
+  --glass-x: 50%;
+  --glass-y: 20%;
+  position: relative;
+  overflow: hidden;
+}
+
+.lp-liquid-glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    var(--glass-rim) 0%,
+    var(--glass-rim-dim) 44%,
+    var(--glass-rim) 100%
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.lp-liquid-glass::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    360px circle at var(--glass-x) var(--glass-y),
+    var(--glass-sheen),
+    transparent 62%
+  );
+  opacity: 0;
+  transition: opacity 380ms var(--ease-crisp-out);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.lp-liquid-glass:hover::after,
+.lp-liquid-glass[data-glass-active]::after {
+  opacity: 1;
+}
+
+.topbar[data-scrolled] {
+  box-shadow:
+    inset 0 1px 0 var(--glass-rim),
+    0 4px 14px rgb(12 64 81 / 0.06),
+    0 14px 40px rgb(12 64 81 / 0.10);
+}
+
+.lp-demo {
+  box-shadow:
+    inset 0 1px 0 var(--glass-rim),
+    0 4px 12px rgb(12 64 81 / 0.06),
+    0 28px 80px rgb(12 64 81 / 0.14);
+}
+
+.lp-theme-glass {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 18px 52px rgb(8 36 43 / 0.28);
+}
+
+.board-frame {
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    inset 0 1px 0 var(--glass-rim),
+    var(--shadow);
+}
+
+/* 2. Motion: FLIP sliding active indicator on tabs & difficulty control */
+.lp-tabs[data-motion-tabs],
+.difficulty-control[data-motion-tabs] {
+  position: relative;
+  isolation: isolate;
+}
+
+.lp-tab-indicator {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid var(--action);
+  box-shadow: 0 4px 14px rgb(8 111 144 / 0.14);
+  pointer-events: none;
+  z-index: 0;
+  transition:
+    transform 360ms var(--ease-liquid),
+    width 360ms var(--ease-liquid),
+    height 360ms var(--ease-liquid),
+    opacity 200ms var(--ease-crisp-out);
+  will-change: transform, width;
+}
+
+.difficulty-control[data-motion-tabs] .lp-tab-indicator {
+  border-radius: calc(var(--radius-sm) - 2px);
+  background: var(--action);
+  border-color: var(--action);
+  box-shadow: 0 4px 14px rgb(8 111 144 / 0.22);
+}
+
+.lp-tabs[data-motion-tabs] > button,
+.difficulty-control[data-motion-tabs] > button {
+  position: relative;
+  z-index: 1;
+  transition: color 240ms var(--ease-crisp-out), border-color 240ms var(--ease-crisp-out), transform 220ms var(--ease-rebound);
+}
+
+.lp-tabs[data-motion-tabs] > button[aria-selected="true"] {
+  background: transparent;
+  border-color: transparent;
+}
+
+.difficulty-control[data-motion-tabs] > button[aria-pressed="true"] {
+  background: transparent;
+  color: var(--on-action);
+}
+
+/* 3. NumberFlow: per-digit vertical odometer roll with steady tabular-nums */
+.nf-root {
+  display: inline-flex;
+  align-items: baseline;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+.nf-slot {
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  overflow: hidden;
+  height: 1.15em;
+  min-width: 0.62em;
+}
+
+.nf-slot.nf-static {
+  min-width: auto;
+  overflow: visible;
+}
+
+.nf-char {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.nf-char.nf-enter {
+  animation: nf-roll-in 320ms var(--ease-crisp-out) both;
+}
+
+.nf-char.nf-exit {
+  position: absolute;
+  inset: 0;
+  display: inline-flex;
+  justify-content: center;
+  animation: nf-roll-out 260ms var(--ease-crisp-out) both;
+  pointer-events: none;
+}
+
+@keyframes nf-roll-in {
+  from {
+    transform: translateY(72%);
+    opacity: 0;
+    filter: blur(1.5px);
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+@keyframes nf-roll-out {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-72%);
+    opacity: 0;
+  }
+}
+
+/* 4. dnd-kit: pointer drag-to-place digit chip & drop anticipation */
+.lp-drag-chip {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  color: var(--on-action);
+  background: color-mix(in srgb, var(--action) 90%, #ffffff 10%);
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    0 14px 32px rgb(8 64 81 / 0.34);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  pointer-events: none;
+  transform: translate3d(-999px, -999px, 0) scale(1.12);
+  transition: transform 140ms var(--ease-rebound), opacity 140ms ease;
+  will-change: transform;
+}
+
+.lp-drag-chip[data-settling] {
+  transition: transform 240ms var(--ease-crisp-out), opacity 220ms ease;
+  opacity: 0;
+}
+
+.lp-cell[data-drag-over],
+.sudoku-cell[data-drag-over] {
+  background: color-mix(in srgb, var(--action) 24%, var(--board-cell)) !important;
+  box-shadow: inset 0 0 0 2.5px var(--action) !important;
+  transform: scale(1.04);
+  z-index: 3;
+  transition: transform 180ms var(--ease-rebound), background-color 140ms ease;
+}
+
+.lp-cell[data-drag-peer],
+.sudoku-cell[data-drag-peer] {
+  background: color-mix(in srgb, var(--board-peer) 85%, var(--accent-soft)) !important;
+}
+
+.lp-keypad button,
+.number-button {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  transition: transform 220ms var(--ease-rebound), background-color 180ms ease, border-color 180ms ease, box-shadow 220ms var(--ease-crisp-out);
+}
+
+.lp-keypad button:active,
+.number-button:active {
+  transform: scale(0.93);
+}
+
+.number-button {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+}
+
+.number-button .num-remaining {
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--muted);
+  opacity: 0.85;
+}
+
+.number-button:disabled .num-remaining {
+  opacity: 0.3;
+}
+
+/* 5. Animate UI: elastic switch thumb stretch & centered icon state morph */
+.lp-switch > span {
+  transition: background-color 240ms var(--ease-crisp-out), border-color 240ms var(--ease-crisp-out);
+}
+
+.lp-switch > span::before {
+  transition:
+    inset-inline-start 280ms var(--ease-rebound),
+    width 180ms var(--ease-crisp-out),
+    background-color 200ms ease;
+}
+
+.lp-switch:active > span::before {
+  width: 14px;
+}
+
+.tool-button {
+  transition: transform 220ms var(--ease-rebound), background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.tool-button:active {
+  transform: scale(0.94);
+}
+
+.tool-button[data-morph="done"] svg,
+.share-link-button[data-morph="done"] svg,
+.button.android-dl[data-morph="done"] .android-icon {
+  animation: lp-icon-pop 380ms var(--ease-rebound) both;
+}
+
+@keyframes lp-icon-pop {
+  0% { transform: scale(0.65); opacity: 0.4; }
+  60% { transform: scale(1.16); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* 6. React Bits: staggered blur-to-crisp headline tokens + calm ambient aurora */
+.lp-hero h1 span.rb-token,
+.rb-token {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(10px);
+  filter: blur(6px);
+  animation: rb-reveal 560ms var(--ease-crisp-out) forwards;
+  animation-delay: calc(var(--rb-i, 0) * 34ms);
+  will-change: transform, opacity, filter;
+}
+
+@keyframes rb-reveal {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+.lp-ambient-aurora {
+  position: absolute;
+  inset: -12% -8%;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.42;
+  background:
+    radial-gradient(46% 38% at 22% 28%, color-mix(in srgb, var(--primary) 16%, transparent), transparent 72%),
+    radial-gradient(42% 36% at 80% 62%, color-mix(in srgb, var(--gold) 14%, transparent), transparent 70%);
+  animation: lp-aurora-drift 26s var(--ease-calm-inout) infinite alternate;
+  will-change: transform;
+}
+
+.lp-ambient-aurora[data-paused="true"] {
+  animation-play-state: paused;
+}
+
+@keyframes lp-aurora-drift {
+  0% { transform: translate3d(-1.8%, -1.2%, 0) scale(1); }
+  100% { transform: translate3d(2.2%, 1.6%, 0) scale(1.05); }
+}
+
+/* 7. Magic UI: board completion progress bar, copy/share micro-interaction, CTA sheen */
+.lp-progress-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-block: 6px 10px;
+}
+
+.lp-progress-track {
+  position: relative;
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--border) 68%, transparent);
+  overflow: hidden;
+}
+
+.lp-progress-fill {
+  position: relative;
+  height: 100%;
+  width: 0%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--action), color-mix(in srgb, var(--primary) 72%, var(--gold) 28%));
+  transition: width 420ms var(--ease-crisp-out);
+  will-change: width;
+}
+
+.lp-progress-fill::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  width: 18px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.72));
+  border-radius: inherit;
+}
+
+.lp-progress-pct {
+  min-width: 3.2em;
+  text-align: end;
+  font-size: 12px;
+  font-weight: 750;
+  color: var(--action);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Android download CTA button + subtle Magic UI sheen */
+.button.web-play,
+.button.android-dl {
+  position: relative;
+  overflow: hidden;
+}
+
+.button.web-play::after,
+.button.android-dl::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 28%, var(--shimmer-tint) 50%, transparent 72%);
+  transform: translateX(-125%);
+  transition: transform 680ms var(--ease-crisp-out);
+  pointer-events: none;
+}
+
+.button.web-play:hover::after,
+.button.android-dl:hover::after {
+  transform: translateX(125%);
+}
+
+.button.android-dl {
+  background: color-mix(in srgb, var(--surface) 92%, var(--accent-soft));
+  border-color: color-mix(in srgb, var(--action) 42%, var(--border));
+  color: var(--text);
+}
+
+.button.android-dl:hover {
+  border-color: var(--action);
+  background: var(--accent-soft);
+  color: var(--action);
+}
+
+.button.android-dl .android-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+  background: color-mix(in srgb, var(--action) 13%, transparent);
+  color: var(--action);
+}
+
+.button.android-dl .android-icon {
+  width: 19px;
+  height: 19px;
+  flex: none;
+}
+
+.share-link-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 220ms var(--ease-rebound), border-color 180ms ease, background-color 180ms ease, color 180ms ease;
+}
+
+.share-link-button:hover {
+  border-color: var(--action);
+  color: var(--action);
+  background: var(--accent-soft);
+}
+
+.share-link-button[data-morph="done"] {
+  border-color: var(--action);
+  background: var(--action);
+  color: var(--on-action);
+}
+
+.share-link-button svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+
+/* Android device showcase portrait phone presentation */
+.lp-device-pictures[data-device="android"] {
+  display: flex;
+  justify-content: center;
+}
+
+.lp-device-pictures[data-device="android"] img {
+  width: min(100%, 290px);
+  height: auto;
+  border-radius: 26px;
+  box-shadow: 0 22px 60px rgb(12 64 81 / 0.22);
+}
+
+/* Reduced motion: disable continuous drift, blur-in, and rolls cleanly */
+@media (prefers-reduced-motion: reduce) {
+  .rb-token {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    animation: none !important;
+  }
+  .lp-ambient-aurora {
+    animation: none !important;
+    display: none !important;
+  }
+  .nf-char.nf-enter,
+  .nf-char.nf-exit,
+  .lp-tab-indicator,
+  .lp-progress-fill,
+  .button.web-play::after,
+  .button.android-dl::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

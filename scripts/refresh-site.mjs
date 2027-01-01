@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {escapeHTML, productContent, updateProductPages} from './update-product-content.mjs';
-import {renderHome, storeLink} from './render-home.mjs';
+import {renderHome, storeLink, androidLink} from './render-home.mjs';
 
 // Apply the same localized facts before deriving homepage guide cards.
 updateProductPages();
@@ -66,7 +66,9 @@ for (const [code, folder, , heading, caption, guideHeading, skip] of locales) {
     html = html.replace(/(<\/nav>)\s*<label class="language-switch">[\s\S]*?<\/label>/, '$1');
     html = html.replace(/<nav class="nav"[^>]*>[\s\S]*?<\/nav>/, `${toggle}<nav class="nav" id="site-navigation" aria-label="${navigationLabels[code]}">${nav}</nav>${label}`);
     if (!html.includes('style/refresh.css')) html = html.replace('</head>', `  <link rel="stylesheet" href="${prefix}style/refresh.css">\n</head>`);
+    if (!html.includes('style/motion.css')) html = html.replace('</head>', `  <link rel="stylesheet" href="${prefix}style/motion.css">\n</head>`);
     if (!html.includes('scripts/site-chrome.js')) html = html.replace('</head>', `  <script src="${prefix}scripts/site-chrome.js" defer></script>\n</head>`);
+    if (!html.includes('scripts/motion-ui.js')) html = html.replace('</head>', `  <script src="${prefix}scripts/motion-ui.js" defer></script>\n</head>`);
     html = html.replace(/<body([^>]*)>/, (_, attrs) => `<body${attrs.replace(/ data-site-design="[^"]*"/g, '')} data-site-design="focus-2026">`);
     // These icons repeat adjacent link text. CSS keeps them decorative without
     // empty-alt <img> elements being reported as missing text by Bing's checker.
@@ -89,7 +91,7 @@ for (const [code, folder, , heading, caption, guideHeading, skip] of locales) {
         if (!title || !intro) throw new Error(`Missing localized guide copy: ${name}/${code}`);
         return {name, title, intro};
       });
-      const main = renderHome({copy:productContent.locales[code], ui, heading, caption, guideHeading, guides, mainId, prefix, store:storeLink(storeLabel), code});
+      const main = renderHome({copy:productContent.locales[code], ui, heading, caption, guideHeading, guides, mainId, prefix, store:storeLink(storeLabel), android:androidLink(ui.androidDownload || 'Android APK'), code});
       html = html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/, () => main);
     }
     html = html.replace(/<footer class="footer">([\s\S]*?)<\/footer>/, (_, content) => {
