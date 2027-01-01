@@ -515,6 +515,13 @@
   box-shadow: 0 22px 60px rgb(12 64 81 / 0.22);
 }
 
+.language-switch select {
+  height: 44px;
+  line-height: 42px;
+  padding-block: 0;
+  vertical-align: middle;
+}
+
 /* Reduced motion: disable continuous drift, blur-in, and rolls cleanly */
 @media (prefers-reduced-motion: reduce) {
   .rb-token {

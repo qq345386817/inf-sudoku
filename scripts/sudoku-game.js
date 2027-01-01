@@ -504,6 +504,11 @@
     completionTextElement.textContent = t.completeBody.replace("{time}", time);
     completionElement.hidden = false;
     announce(t.complete);
+    if (window.InfSudokuMotion?.trackWebEvent) {
+      const secs = elapsedSeconds();
+      const bucket = secs < 30 ? "under_30s" : secs < 60 ? "30_59s" : secs < 180 ? "1_2m" : secs < 600 ? "3_9m" : "10m_plus";
+      window.InfSudokuMotion.trackWebEvent("game_complete", { mode: "classic", level: difficulty, duration: bucket });
+    }
   }
 
   function newGame() {
@@ -531,6 +536,9 @@
       announce(t.ready);
       gameRoot.classList.remove("game-loading");
       newGameButton.disabled = false;
+      if (window.InfSudokuMotion?.trackWebEvent) {
+        window.InfSudokuMotion.trackWebEvent("game_start", { mode: "classic", level: difficulty, source: "web_play" });
+      }
     }, 20);
   }
 

@@ -46,9 +46,10 @@ function tabs(id, label, entries) {
   ).join('')}</div>`;
 }
 
-export function renderHome({copy, ui, heading, caption, guideHeading, guides, mainId, prefix, store, android, code}) {
+export function renderHome({copy, ui, heading, caption, guideHeading, guides, mainId, prefix, store, androidHero, androidFinale, code}) {
   const play = `<a class="button web-play" href="play">${e(ui.play)}${arrow}</a>`;
-  const actions = `<div class="lp-actions">${play}${store}${android}</div>`;
+  const heroActions = `<div class="lp-actions">${play}${store}${androidHero}</div>`;
+  const finaleActions = `<div class="lp-actions">${play}${store}${androidFinale}</div>`;
   const eyebrow = value => `<p class="lp-eyebrow">${e(value)}</p>`;
   const info = (title, body) => `<div class="lp-feature-copy"><h2>${e(title)}</h2><p>${e(body)}</p></div>`;
   const weekdays = new Intl.DateTimeFormat(code, {weekday: 'narrow', timeZone: 'UTC'});
@@ -61,7 +62,7 @@ export function renderHome({copy, ui, heading, caption, guideHeading, guides, ma
       ${eyebrow(ui.kicker)}
       <h1><span>${e(heading[0])}</span><span>${e(heading[1])}</span></h1>
       <p class="lp-lead">${e(ui.tagline)}</p>
-      ${actions}
+      ${heroActions}
       <p class="lp-platforms"><span aria-hidden="true"></span>iPhone · iPad · Mac · Apple TV · Android</p>
     </section>
     <section class="lp-demo-track" aria-labelledby="demo-title">
@@ -146,7 +147,7 @@ export function renderHome({copy, ui, heading, caption, guideHeading, guides, ma
     </section>
     <section class="lp-cta">
       <h2>${e(ui.endTitle)}</h2>
-      ${actions}
+      ${finaleActions}
       <p>${e(caption)}</p>
     </section>
   </div>
@@ -157,6 +158,6 @@ export function storeLink(label) {
   return `<a class="button secondary store" href="https://apps.apple.com/app/id${productContent.appId}" target="_blank" rel="noopener"><span class="store-icon" aria-hidden="true"></span>${label}</a>`;
 }
 
-export function androidLink(label) {
-  return `<a class="button secondary android-dl" href="https://infsudoku-api.luopeike.com/downloads/android/InfinitySudoku-latest.apk" data-apk-download><svg class="android-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67c-.19-.28-.54-.37-.83-.22-.3.16-.42.54-.26.85L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg><span>${e(label)}</span><small class="android-badge">APK</small></a>`;
+export function androidLink(label, source = 'hero') {
+  return `<a class="button secondary android-dl" href="https://infsudoku-api.luopeike.com/downloads/android/InfinitySudoku-latest.apk?src=${e(source)}" data-apk-download data-apk-source="${e(source)}"><svg class="android-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67c-.19-.28-.54-.37-.83-.22-.3.16-.42.54-.26.85L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg><span>${e(label)}</span><small class="android-badge">APK</small></a>`;
 }

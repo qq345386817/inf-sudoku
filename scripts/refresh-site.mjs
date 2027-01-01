@@ -91,7 +91,7 @@ for (const [code, folder, , heading, caption, guideHeading, skip] of locales) {
         if (!title || !intro) throw new Error(`Missing localized guide copy: ${name}/${code}`);
         return {name, title, intro};
       });
-      const main = renderHome({copy:productContent.locales[code], ui, heading, caption, guideHeading, guides, mainId, prefix, store:storeLink(storeLabel), android:androidLink(ui.androidDownload || 'Android APK'), code});
+      const main = renderHome({copy:productContent.locales[code], ui, heading, caption, guideHeading, guides, mainId, prefix, store:storeLink(storeLabel), androidHero:androidLink(ui.androidDownload || 'Android APK', 'hero'), androidFinale:androidLink(ui.androidDownload || 'Android APK', 'finale'), code});
       html = html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/, () => main);
     }
     html = html.replace(/<footer class="footer">([\s\S]*?)<\/footer>/, (_, content) => {

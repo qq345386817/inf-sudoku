@@ -357,17 +357,68 @@
     });
   }
 
+  /* Privacy-safe anonymous first-party web telemetry (Cloudflare D1 via /v1/events) */
+  function uuidV4() {
+    if (window.crypto?.randomUUID) return window.crypto.randomUUID();
+    return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (c) => {
+      const r = (Math.random() * 16) | 0;
+      return (c === "x" ? r : (r & 0x3) | 0x8).toString(16);
+    });
+  }
+
+  let webSessionId = null;
+  function trackWebEvent(name, properties = {}) {
+    try {
+      if (location.hostname === "127.0.0.1" || location.hostname === "localhost") return;
+      let installId = localStorage.getItem("infsudoku_web_install_id");
+      if (!installId) {
+        installId = uuidV4();
+        localStorage.setItem("infsudoku_web_install_id", installId);
+      }
+      if (!webSessionId) webSessionId = uuidV4();
+      const payload = JSON.stringify({
+        schemaVersion: 1,
+        appID: "infinity-sudoku",
+        installationID: installId,
+        sessionID: webSessionId,
+        context: {
+          appVersion: "1.4.0",
+          buildNumber: "50",
+          platform: "web",
+          osVersion: (navigator.platform || "web").slice(0, 60),
+          locale: (document.documentElement.lang || navigator.language || "en").slice(0, 32)
+        },
+        events: [{
+          id: uuidV4(),
+          name,
+          occurredAt: new Date().toISOString(),
+          properties
+        }]
+      });
+      fetch("https://infsudoku-api.luopeike.com/v1/events", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: payload,
+        keepalive: true
+      }).catch(() => {});
+    } catch {
+      // Never block UI on telemetry errors.
+    }
+  }
+
   function boot() {
     initLiquidGlass();
     initSlidingTabs();
     initReactBits();
     initMicroInteractions();
+    trackWebEvent("app_open", { source: location.pathname.includes("play") ? "web_play" : "web_home" });
   }
 
   window.InfSudokuMotion = {
     bezier: createBezierEasing,
     renderNumberFlow,
-    attachDigitDrag
+    attachDigitDrag,
+    trackWebEvent
   };
 
   if (document.readyState === "loading") {

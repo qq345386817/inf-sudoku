@@ -27,7 +27,7 @@
         "android": "Play natively on Android with the same unique-solution 9x9 engine, cell popover and docked keypad, 21 Eastern art themes, daily challenges, and system printing. Install directly via the official APK."
       },
       "faqTitle": "App features and common questions",
-      "platformTitle": "Choose your Apple screen",
+      "platformTitle": "Play on every screen",
       "dailyHeading": "Daily Sudoku challenges and local history",
       "printHeading": "Print Sudoku on iPhone, iPad, and Mac",
       "questions": [
@@ -66,7 +66,7 @@
         "android": "在 Android 上畅玩原生 1.4.0 版本：同样具备唯一解 9×9 引擎、默认格子浮层与底部键盘、21 款东方美学主题、每日挑战与系统打印，支持官网直装 APK。"
       },
       "faqTitle": "App 功能与常见问题",
-      "platformTitle": "选择你的 Apple 设备",
+      "platformTitle": "在所有常用设备上畅玩",
       "dailyHeading": "每日数独挑战与本机完成记录",
       "printHeading": "在 iPhone、iPad 和 Mac 上打印数独",
       "questions": [
@@ -105,7 +105,7 @@
         "android": "在 Android 上暢玩原生 1.4.0 版本：同樣具備唯一解 9×9 引擎、格子浮層與底部鍵盤、21 款東方美學主題、每日挑戰與系統列印，支援官網直裝 APK。"
       },
       "faqTitle": "App 功能與常見問題",
-      "platformTitle": "選擇你的 Apple 裝置",
+      "platformTitle": "在所有常用裝置上暢玩",
       "dailyHeading": "每日數獨挑戰與本機完成記錄",
       "printHeading": "在 iPhone、iPad 和 Mac 上列印數獨",
       "questions": [
@@ -144,7 +144,7 @@
         "android": "Android版でも同じ一意解9×9エンジン、セルポップアップ＆下部キーパッド、21種の和・東洋アートテーマ、デイリーチャレンジ、印刷に対応。公式APKで直接インストールできます。"
       },
       "faqTitle": "アプリの機能とよくある質問",
-      "platformTitle": "Appleデバイスに合わせて",
+      "platformTitle": "どの画面でも快適にプレイ",
       "dailyHeading": "毎日の数独と端末内の達成履歴",
       "printHeading": "iPhone・iPad・Macで数独を印刷",
       "questions": [
@@ -183,7 +183,7 @@
         "android": "Android에서도 동일한 유일해 9×9 엔진, 셀 팝오버 및 하단 키패드, 21가지 동양 아트 테마, 데일리 챌린지, 인쇄 기능을 공식 APK로 바로 설치해 즐길 수 있습니다."
       },
       "faqTitle": "앱 기능과 자주 묻는 질문",
-      "platformTitle": "Apple 기기에 맞춰 즐기기",
+      "platformTitle": "모든 화면에서 즐기는 스도쿠",
       "dailyHeading": "매일 스도쿠 도전과 기기 내 완료 기록",
       "printHeading": "iPhone, iPad, Mac에서 스도쿠 인쇄",
       "questions": [
@@ -222,7 +222,7 @@
         "android": "Spiele nativ auf Android mit derselben 9×9-Engine mit eindeutiger Lösung, Zell-Popover und Tastenfeld, 21 Themen, täglichen Herausforderungen und Druckfunktion – direkt als offizielle APK."
       },
       "faqTitle": "App-Funktionen und häufige Fragen",
-      "platformTitle": "Für deinen Apple-Bildschirm",
+      "platformTitle": "Auf jedem Bildschirm spielen",
       "dailyHeading": "Tägliches Sudoku und lokaler Verlauf",
       "printHeading": "Sudoku auf iPhone, iPad und Mac drucken",
       "questions": [
@@ -261,7 +261,7 @@
         "android": "Jouez nativement sur Android avec le même moteur 9×9 à solution unique, le sélecteur flottant, 21 thèmes artistiques, les défis quotidiens et l’impression — installation directe via l’APK officiel."
       },
       "faqTitle": "Fonctions de l’app et questions fréquentes",
-      "platformTitle": "Choisissez votre écran Apple",
+      "platformTitle": "Jouez sur chaque écran",
       "dailyHeading": "Défis Sudoku quotidiens et historique local",
       "printHeading": "Imprimer un Sudoku sur iPhone, iPad et Mac",
       "questions": [
@@ -300,7 +300,7 @@
         "android": "Juega de forma nativa en Android con el mismo motor 9×9 de solución única, selector flotante y teclado inferior, 21 temas artísticos, desafíos diarios e impresión mediante el APK oficial."
       },
       "faqTitle": "Funciones de la app y preguntas frecuentes",
-      "platformTitle": "Elige tu pantalla Apple",
+      "platformTitle": "Juega en cada pantalla",
       "dailyHeading": "Retos diarios de Sudoku e historial local",
       "printHeading": "Imprime Sudoku desde iPhone, iPad y Mac",
       "questions": [
@@ -339,7 +339,7 @@
         "android": "Gioca nativamente su Android con lo stesso motore 9×9 a soluzione unica, selettore flottante e tastierino, 21 temi artistici, sfide giornaliere e stampa tramite APK ufficiale."
       },
       "faqTitle": "Funzioni dell’app e domande frequenti",
-      "platformTitle": "Scegli il tuo schermo Apple",
+      "platformTitle": "Gioca su ogni schermo",
       "dailyHeading": "Sfide Sudoku quotidiane e storico locale",
       "printHeading": "Stampa Sudoku da iPhone, iPad e Mac",
       "questions": [
@@ -378,7 +378,7 @@
         "android": "Играйте на Android с тем же движком судоку 9×9 с единственным решением, всплывающим выбором цифр, 21 темой, ежедневными задачами и печатью — прямая установка официального APK."
       },
       "faqTitle": "Возможности приложения и частые вопросы",
-      "platformTitle": "Выберите устройство Apple",
+      "platformTitle": "Играйте на любом экране",
       "dailyHeading": "Ежедневное судоку и локальная история",
       "printHeading": "Печать судоку с iPhone, iPad и Mac",
       "questions": [
@@ -417,7 +417,7 @@
         "android": "العب على Android بنفس محرك 9×9 ذي الحل الوحيد، وقائمة الخانة ولوحة الأرقام، و21 سمة فنية، والتحديات اليومية والطباعة عبر ملف APK الرسمي مباشرة."
       },
       "faqTitle": "ميزات التطبيق والأسئلة الشائعة",
-      "platformTitle": "اختر جهاز Apple المناسب",
+      "platformTitle": "العب على جميع شاشاتك",
       "dailyHeading": "تحديات سودوكو اليومية والسجل المحلي",
       "printHeading": "اطبع سودوكو من iPhone وiPad وMac",
       "questions": [
