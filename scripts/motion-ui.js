@@ -382,7 +382,7 @@
         installationID: installId,
         sessionID: webSessionId,
         context: {
-          appVersion: "1.4.0",
+          appVersion: "1.4.1",
           buildNumber: "50",
           platform: "web",
           osVersion: (navigator.platform || "web").slice(0, 60),

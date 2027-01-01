@@ -38,7 +38,7 @@ export function updateProductPages() {
     const appSchema = {
       '@context':'https://schema.org', '@type':'SoftwareApplication', '@id':`${baseURL}#app`,
       name:copy.name, description:copy.promo, url:baseURL, inLanguage:code,
-      applicationCategory:'GameApplication', operatingSystem:'iOS, iPadOS, macOS, tvOS',
+      applicationCategory:'GameApplication', operatingSystem:'iOS, iPadOS, macOS, tvOS, Android',
       image:`${origin}/favicon/android-chrome-512x512.png`, sameAs:[`https://apps.apple.com/app/id${productContent.appId}`],
       featureList:[copy.daily.body, copy.candidates.body, copy.themes.body, copy.print],
       offers:{'@type':'Offer', price:'0', priceCurrency:'USD'}
@@ -61,7 +61,7 @@ export function updateProductPages() {
         lead = copy.intro;
         faq = appFAQs(copy);
         body = [copy.daily, copy.candidates, copy.themes].map(feature => section(feature.title, paragraph(feature.body))).join('');
-        body += section(copy.platformTitle, Object.entries(copy.platforms).map(([platform, text]) => `<h3>${{ios:'iPhone · iPad', mac:'Mac', tv:'Apple TV'}[platform]}</h3>${paragraph(text)}`).join(''));
+        body += section(copy.platformTitle, Object.entries(copy.platforms).map(([platform, text]) => `<h3>${{ios:'iPhone · iPad', mac:'Mac', tv:'Apple TV', android:'Android'}[platform]}</h3>${paragraph(text)}`).join(''));
         body += `<section class="section play-faq"><h2>${escapeHTML(copy.faqTitle)}</h2>${faq.map(([question, answer]) => `<details><summary>${escapeHTML(question)}</summary>${paragraph(answer)}</details>`).join('')}</section>`;
       } else if (route === 'daily-sudoku-focus') {
         title = copy.dailyHeading;
